@@ -1,0 +1,870 @@
+[
+  {
+    "file": "MouthFront-b.png",
+    "language": "English",
+    "view": "front",
+    "sha256": "eec9e0a379a6160fc87761f31b130c50da34b9bca7fcac5917a6a1838523f808",
+    "bytes": 116526
+  },
+  {
+    "file": "MouthFront-ch.png",
+    "language": "English",
+    "view": "front",
+    "sha256": "fec37114fe6a65bc3665fd42b4c8a621db2acc1c50ceafd36d743cb0a09a387c",
+    "bytes": 111614
+  },
+  {
+    "file": "MouthFront-d.png",
+    "language": "English",
+    "view": "front",
+    "sha256": "24df6f20c37755d29a8e19838ec5ea5434f43e22feee8b2b2324d1501dd4eb75",
+    "bytes": 124192
+  },
+  {
+    "file": "MouthFront-dh.png",
+    "language": "English",
+    "view": "front",
+    "sha256": "5b3e57ff3d93a35d321526b765d514d58eef340c75c032543aa7262a26d74614",
+    "bytes": 100969
+  },
+  {
+    "file": "MouthFront-f.png",
+    "language": "English",
+    "view": "front",
+    "sha256": "6d7ac6ca1b4938d166114467a4d46bf639bfa027273f6f361837415fe479c60c",
+    "bytes": 125708
+  },
+  {
+    "file": "MouthFront-g.png",
+    "language": "English",
+    "view": "front",
+    "sha256": "51f7bab5936d8e281c19ce4ebdce74034a1c6649240ef66eb3e3b808b27c9dcd",
+    "bytes": 117671
+  },
+  {
+    "file": "MouthFront-h.png",
+    "language": "English",
+    "view": "front",
+    "sha256": "49a361926bd51f465a83b8d0f091c8ff3da2b0e2f42c43c90363aa9d4e10c0a8",
+    "bytes": 118598
+  },
+  {
+    "file": "MouthFront-jh.png",
+    "language": "English",
+    "view": "front",
+    "sha256": "084b81139e3d94e816a4770f7176e135a8c1dd5bcbc2c645843c4cacade19cba",
+    "bytes": 107080
+  },
+  {
+    "file": "MouthFront-k.png",
+    "language": "English",
+    "view": "front",
+    "sha256": "acd323d44b6a60b6b371be4898af1503ab165ae6a0ddda7a628e2868965394c6",
+    "bytes": 117310
+  },
+  {
+    "file": "MouthFront-l.png",
+    "language": "English",
+    "view": "front",
+    "sha256": "b1fb03acffbc2452d31ee533d17eecbc17baf259a947eb5c54e87d1f1c35c919",
+    "bytes": 119366
+  },
+  {
+    "file": "MouthFront-m.png",
+    "language": "English",
+    "view": "front",
+    "sha256": "fac35b3251f95356b88b3a6343f5137db528769494fd0d0ac518d53ec7a0d379",
+    "bytes": 112720
+  },
+  {
+    "file": "MouthFront-n.png",
+    "language": "English",
+    "view": "front",
+    "sha256": "fd164b7d323a7c49779bc5d168b3baa4182b14fab3119f0bebb9698419e5cc60",
+    "bytes": 121404
+  },
+  {
+    "file": "MouthFront-ng.png",
+    "language": "English",
+    "view": "front",
+    "sha256": "5474600babe961fffca30e7062fe51189ce2bead31b89f2ad747ce340458cf1e",
+    "bytes": 104582
+  },
+  {
+    "file": "MouthFront-p.png",
+    "language": "English",
+    "view": "front",
+    "sha256": "3968fe0d2cc6b4e8b52b0fe491cd67488cfed8135f94ab31b59b2599867851cf",
+    "bytes": 124099
+  },
+  {
+    "file": "MouthFront-r.png",
+    "language": "English",
+    "view": "front",
+    "sha256": "a6f26637af3e6b43abf0c7d23470a67661abc1f1f6592cf4c2425c53bcb6d0cf",
+    "bytes": 114762
+  },
+  {
+    "file": "MouthFront-s.png",
+    "language": "English",
+    "view": "front",
+    "sha256": "051965284e467e15a98330edc9057fd16e95da0c837d87f3462f87fc2ac3544b",
+    "bytes": 114320
+  },
+  {
+    "file": "MouthFront-sh.png",
+    "language": "English",
+    "view": "front",
+    "sha256": "2723ed0fb98898defe0d04ef94ef6f095d0300aadf8df1f816099eb23281d0c6",
+    "bytes": 122327
+  },
+  {
+    "file": "MouthFront-t.png",
+    "language": "English",
+    "view": "front",
+    "sha256": "a7796601a7574107dbdb3a3d3ac8dd10f167dab1a0a9653290241520f6f7140c",
+    "bytes": 103831
+  },
+  {
+    "file": "MouthFront-th.png",
+    "language": "English",
+    "view": "front",
+    "sha256": "d0aae28c461d7d8cde358bf52ba4ec0f09cdb0d54dd466a95b231377f0516a2e",
+    "bytes": 101822
+  },
+  {
+    "file": "MouthFront-v-a.png",
+    "language": "English",
+    "view": "front",
+    "sha256": "9b02107ad4d93c296bd9b9e2e5004b77392f20add1f55dcedcbeb6d3863305e5",
+    "bytes": 120475
+  },
+  {
+    "file": "MouthFront-v-ae.png",
+    "language": "English",
+    "view": "front",
+    "sha256": "3a59bcc6e63721d9da495c8be9b69e8d49e6b51fefc0f94103d1ddb6fdd7471e",
+    "bytes": 117628
+  },
+  {
+    "file": "MouthFront-v-e.png",
+    "language": "English",
+    "view": "front",
+    "sha256": "42eebd0c42f608078980cccc54c425429229cbcc84b3619081fe7fa41f93a047",
+    "bytes": 127937
+  },
+  {
+    "file": "MouthFront-v-er.png",
+    "language": "English",
+    "view": "front",
+    "sha256": "f5784d85eb217c47d99452cd0808282fe6792082d227156a07f342278db4213c",
+    "bytes": 104786
+  },
+  {
+    "file": "MouthFront-v-i.png",
+    "language": "English",
+    "view": "front",
+    "sha256": "29d7b516612b86b36fe9bdcf56bace7dddc233545011fb2703f589e63ebc2530",
+    "bytes": 99201
+  },
+  {
+    "file": "MouthFront-v-o.png",
+    "language": "English",
+    "view": "front",
+    "sha256": "bb52df4f57ff6b312b7157e4d9737aeee66ec3340ae7598fea6bbfb97b246ae1",
+    "bytes": 121912
+  },
+  {
+    "file": "MouthFront-v-u.png",
+    "language": "English",
+    "view": "front",
+    "sha256": "aa62b7388224743737eaca718006cb8803a7ecc0e55d3ebc7095217f291f9b93",
+    "bytes": 111659
+  },
+  {
+    "file": "MouthFront-v.png",
+    "language": "English",
+    "view": "front",
+    "sha256": "63181f5ddde1c036aacb36d479bed66cdf5f16720f0d82a3c85417646fad4206",
+    "bytes": 108430
+  },
+  {
+    "file": "MouthFront-w.png",
+    "language": "English",
+    "view": "front",
+    "sha256": "570e564380c684030fca697320b4390cdc4c072cf19fec88b3b88d0e65ffac10",
+    "bytes": 97213
+  },
+  {
+    "file": "MouthFront-y.png",
+    "language": "English",
+    "view": "front",
+    "sha256": "04208397f03bc76e14a6f9360698633cab446f608c25dbfee9a899476ce53276",
+    "bytes": 109526
+  },
+  {
+    "file": "MouthFront-z.png",
+    "language": "English",
+    "view": "front",
+    "sha256": "483a475ff20dfa9d2ece1d090052388f4ac1aa18b9f9c0af0daaba61ef05df98",
+    "bytes": 117132
+  },
+  {
+    "file": "MouthFront-zh.png",
+    "language": "English",
+    "view": "front",
+    "sha256": "0871a91158c9e140150797c5867ebc35802131471f39f9fc1da45d98a6a92356",
+    "bytes": 122832
+  },
+  {
+    "file": "MouthFrontMandarin-b.png",
+    "language": "Mandarin",
+    "view": "front",
+    "sha256": "9ae64a4ad79f8dcedf8900d82631dc19ddd0d1aa27d3b4f4339996504c210d73",
+    "bytes": 113978
+  },
+  {
+    "file": "MouthFrontMandarin-c.png",
+    "language": "Mandarin",
+    "view": "front",
+    "sha256": "bc5b3287c77d18fb154c7bddd33da0ee18854e639847ef2a1c2c61c1f2004348",
+    "bytes": 120832
+  },
+  {
+    "file": "MouthFrontMandarin-ch.png",
+    "language": "Mandarin",
+    "view": "front",
+    "sha256": "b716157cfd0225e31cbabd19524295677622e27c385253c9d8cac00fe655a1ad",
+    "bytes": 106857
+  },
+  {
+    "file": "MouthFrontMandarin-d.png",
+    "language": "Mandarin",
+    "view": "front",
+    "sha256": "223d48f9d2ddc020c25fc48070edf7e27123f31295f78f09504f0d03ff596e03",
+    "bytes": 119180
+  },
+  {
+    "file": "MouthFrontMandarin-f.png",
+    "language": "Mandarin",
+    "view": "front",
+    "sha256": "d052a9b2081df2a97928b7f77b4cda35d5384a4ed53d5bf463f4bcbf7116ad66",
+    "bytes": 118038
+  },
+  {
+    "file": "MouthFrontMandarin-g.png",
+    "language": "Mandarin",
+    "view": "front",
+    "sha256": "4d1051b0c8a3facf2560aa7f676de6b74d658c33eb9654c309537ce987f41426",
+    "bytes": 94891
+  },
+  {
+    "file": "MouthFrontMandarin-h.png",
+    "language": "Mandarin",
+    "view": "front",
+    "sha256": "cb082eaba0b768ee60f6265265cffaa052376885ef39d00362037c7da4211c28",
+    "bytes": 102599
+  },
+  {
+    "file": "MouthFrontMandarin-j.png",
+    "language": "Mandarin",
+    "view": "front",
+    "sha256": "da46d6e398fd1c6d7dfc4d1d6a93843fac8670827d2f233279d8621f18bb11df",
+    "bytes": 106244
+  },
+  {
+    "file": "MouthFrontMandarin-k.png",
+    "language": "Mandarin",
+    "view": "front",
+    "sha256": "2c93fb1c89487015707dcc405d55fdf2df2673a3d4d73e4fa5abf1f8dddbcb7d",
+    "bytes": 102034
+  },
+  {
+    "file": "MouthFrontMandarin-l.png",
+    "language": "Mandarin",
+    "view": "front",
+    "sha256": "83a9a06a853ba8c76d125f5b1534d0f378cf440bcae1d9f4be2c142cfb8d3faa",
+    "bytes": 125727
+  },
+  {
+    "file": "MouthFrontMandarin-m.png",
+    "language": "Mandarin",
+    "view": "front",
+    "sha256": "8df548e6f64dfeec90ae9ff83e61dc3c4f8e954e4e4bd4f0f56c2e186caa01d7",
+    "bytes": 119528
+  },
+  {
+    "file": "MouthFrontMandarin-n.png",
+    "language": "Mandarin",
+    "view": "front",
+    "sha256": "00d52907bff7cba4d997b2d9f3531411d0837d64f5c785c73ecc2926e377b78c",
+    "bytes": 124498
+  },
+  {
+    "file": "MouthFrontMandarin-ng.png",
+    "language": "Mandarin",
+    "view": "front",
+    "sha256": "086a24088157297b2b872e8831714b9aed7dceee42c7c37b8fcc6802bb478bf7",
+    "bytes": 114285
+  },
+  {
+    "file": "MouthFrontMandarin-p.png",
+    "language": "Mandarin",
+    "view": "front",
+    "sha256": "4a3e8ab7c136b4b39c19847285d7d832e80213d2fe73803b2fed573581c05e5a",
+    "bytes": 121059
+  },
+  {
+    "file": "MouthFrontMandarin-q.png",
+    "language": "Mandarin",
+    "view": "front",
+    "sha256": "6c35de54e03abf843d2d02f952d072af89a725d3cb44b2ac9fbbeb8733f168d7",
+    "bytes": 105923
+  },
+  {
+    "file": "MouthFrontMandarin-r.png",
+    "language": "Mandarin",
+    "view": "front",
+    "sha256": "0050e095a5efbd2c7c583870262256df7e0252cb7a9008b9bc45cd39c310b0ce",
+    "bytes": 119740
+  },
+  {
+    "file": "MouthFrontMandarin-s.png",
+    "language": "Mandarin",
+    "view": "front",
+    "sha256": "77dc689edc6381477bb2feba3ce36ad8cd3a36c4749549b3c72171f2c847258a",
+    "bytes": 121509
+  },
+  {
+    "file": "MouthFrontMandarin-sh.png",
+    "language": "Mandarin",
+    "view": "front",
+    "sha256": "257587257e958b033991d9b828ee19b736d9056f96a790102a2208b2b38853d4",
+    "bytes": 118893
+  },
+  {
+    "file": "MouthFrontMandarin-t.png",
+    "language": "Mandarin",
+    "view": "front",
+    "sha256": "52603d9e6dcb5b0c151c584145a2005c3c118d3bb4f96749c2ffbb4734d5c7e2",
+    "bytes": 122348
+  },
+  {
+    "file": "MouthFrontMandarin-v-a.png",
+    "language": "Mandarin",
+    "view": "front",
+    "sha256": "94244bb2d5258d070afb0927a1af2fa85fa2b24fe6b0f1a6f82419eed97c77e9",
+    "bytes": 109702
+  },
+  {
+    "file": "MouthFrontMandarin-v-e.png",
+    "language": "Mandarin",
+    "view": "front",
+    "sha256": "e9309ce2a1a318cd439c51974c87cbca9f73334f8049cadb92776926ac44cf6e",
+    "bytes": 119691
+  },
+  {
+    "file": "MouthFrontMandarin-v-er.png",
+    "language": "Mandarin",
+    "view": "front",
+    "sha256": "1ca22a3d872cb43b806f8315444aeba21e411cb2dd6a9735fe33c64a906de36f",
+    "bytes": 115187
+  },
+  {
+    "file": "MouthFrontMandarin-v-i.png",
+    "language": "Mandarin",
+    "view": "front",
+    "sha256": "23e7235a6cc60942ff7fde8f7938591579802e462bfdfc06d278f0e97d9d25f9",
+    "bytes": 101405
+  },
+  {
+    "file": "MouthFrontMandarin-v-o.png",
+    "language": "Mandarin",
+    "view": "front",
+    "sha256": "51068f426f8a718f5a355e92cc8d10783dfe914c646db71d85b862679bc9bc69",
+    "bytes": 116830
+  },
+  {
+    "file": "MouthFrontMandarin-v-u.png",
+    "language": "Mandarin",
+    "view": "front",
+    "sha256": "fa34f27bfa18250a60a9015e6277edb06b9e9de560113d7a20f237abae578836",
+    "bytes": 109522
+  },
+  {
+    "file": "MouthFrontMandarin-v-v.png",
+    "language": "Mandarin",
+    "view": "front",
+    "sha256": "36f34467d1db1347682e3e6adf789edea0a08cb3d472943fa9693542ac0cd863",
+    "bytes": 112197
+  },
+  {
+    "file": "MouthFrontMandarin-w.png",
+    "language": "Mandarin",
+    "view": "front",
+    "sha256": "bc61e4bddbd30e554444022978ac58a94c3d3fa091a81fdf235ad5ee8a4e887d",
+    "bytes": 110116
+  },
+  {
+    "file": "MouthFrontMandarin-x.png",
+    "language": "Mandarin",
+    "view": "front",
+    "sha256": "58cc562643033e11dd081c291088e92bc1ac9eedf313cb42761c8dc19cead47a",
+    "bytes": 106684
+  },
+  {
+    "file": "MouthFrontMandarin-y.png",
+    "language": "Mandarin",
+    "view": "front",
+    "sha256": "eaddfaa9e96507765a9e1b79b0d266241fef3a3f52e8761a0eac6cda3b867ae0",
+    "bytes": 115389
+  },
+  {
+    "file": "MouthFrontMandarin-z.png",
+    "language": "Mandarin",
+    "view": "front",
+    "sha256": "6d7f9fd37548a04762bc091e68283939a1652ce41df3c6e56c3767bc05738971",
+    "bytes": 113555
+  },
+  {
+    "file": "MouthFrontMandarin-zh.png",
+    "language": "Mandarin",
+    "view": "front",
+    "sha256": "afef447cb9c2172666d8ab3f1d31b4f5e416b95f0805ab75b44ae3185154cf59",
+    "bytes": 105579
+  },
+  {
+    "file": "MouthSide-b.png",
+    "language": "English",
+    "view": "side",
+    "sha256": "7f7f6ec67126cf39f85b7b7e7eba9aad2a924c14cf59b73fd61e5e8f24f13424",
+    "bytes": 135241
+  },
+  {
+    "file": "MouthSide-ch.png",
+    "language": "English",
+    "view": "side",
+    "sha256": "ec04095d229c6bb0062925b000b467a662e6d84aea6aea095b182d8854a97b36",
+    "bytes": 138249
+  },
+  {
+    "file": "MouthSide-d.png",
+    "language": "English",
+    "view": "side",
+    "sha256": "a94ab522be928c5f510fb0a1ba70e01ec8f1b9a04892868acc6b3aa2bde840a3",
+    "bytes": 127671
+  },
+  {
+    "file": "MouthSide-dh.png",
+    "language": "English",
+    "view": "side",
+    "sha256": "20d971a29c9ab7adf73441424b476fc2e62e09c683bc0cca02961c76426cac84",
+    "bytes": 123334
+  },
+  {
+    "file": "MouthSide-f.png",
+    "language": "English",
+    "view": "side",
+    "sha256": "a5e02cf930043a3c2f36f7e27372b6257b4a12df7ad52585793eb4ace65ef7b8",
+    "bytes": 139103
+  },
+  {
+    "file": "MouthSide-g.png",
+    "language": "English",
+    "view": "side",
+    "sha256": "7fc24f55206926354fc0712e607408221307e98816d25891d298ff04cb93f85f",
+    "bytes": 125827
+  },
+  {
+    "file": "MouthSide-h.png",
+    "language": "English",
+    "view": "side",
+    "sha256": "a971f026811681f203c542add6bbf07ee4f1b9c5b7048d3f389224a59e6fab57",
+    "bytes": 130678
+  },
+  {
+    "file": "MouthSide-jh.png",
+    "language": "English",
+    "view": "side",
+    "sha256": "08dc1ddc81f7df48f10567aaef8d72b120b1694d71e6572271340b87e25487f1",
+    "bytes": 138693
+  },
+  {
+    "file": "MouthSide-k.png",
+    "language": "English",
+    "view": "side",
+    "sha256": "9c10704e213dab24c8be5c6cbbfea356fa03931d676975326a12d8d5bb6c4bd4",
+    "bytes": 130671
+  },
+  {
+    "file": "MouthSide-l.png",
+    "language": "English",
+    "view": "side",
+    "sha256": "bb4f85bda31a3c2b3ed661d70784de1775bbc405081bd7b13675b2f32eadc622",
+    "bytes": 129273
+  },
+  {
+    "file": "MouthSide-m.png",
+    "language": "English",
+    "view": "side",
+    "sha256": "3da4903976e6f2c3d9524d0c188e6ffed46d719aa1723ce048b3c30f863c5774",
+    "bytes": 129388
+  },
+  {
+    "file": "MouthSide-n.png",
+    "language": "English",
+    "view": "side",
+    "sha256": "3cfea02e4f478cad2a9bead7787810a7f4a27266deff093331c7c36fafef9c15",
+    "bytes": 134975
+  },
+  {
+    "file": "MouthSide-ng.png",
+    "language": "English",
+    "view": "side",
+    "sha256": "e6ad36cbe765b5b52b4f94727bafdaf9929caee7435b3074818bf6233ca7642f",
+    "bytes": 112983
+  },
+  {
+    "file": "MouthSide-p.png",
+    "language": "English",
+    "view": "side",
+    "sha256": "774d0f08ba28b65619919014eb1f48759bdd0fa595792ceca33f9bcbeea9fa7d",
+    "bytes": 138686
+  },
+  {
+    "file": "MouthSide-r.png",
+    "language": "English",
+    "view": "side",
+    "sha256": "d7bff68c317d6b528f0dafc419199b9a41a422c8a90347143c72ed520870c6a6",
+    "bytes": 128024
+  },
+  {
+    "file": "MouthSide-s.png",
+    "language": "English",
+    "view": "side",
+    "sha256": "b2d1abc5d72163482eb56e99960cc0e4570b05b32943a59d5424d34993c595e2",
+    "bytes": 129200
+  },
+  {
+    "file": "MouthSide-sh.png",
+    "language": "English",
+    "view": "side",
+    "sha256": "b5ea7be20521d7a26069c99a0faf938c6543e77844d698b2a0336bcd237811df",
+    "bytes": 137888
+  },
+  {
+    "file": "MouthSide-t.png",
+    "language": "English",
+    "view": "side",
+    "sha256": "e2e9a5302d429d45d7d98c47ed864ff12b0972d5625c28148d76a4d9801b7d37",
+    "bytes": 118804
+  },
+  {
+    "file": "MouthSide-th.png",
+    "language": "English",
+    "view": "side",
+    "sha256": "2212ab13152f635dd4c021d29ecd74c8ef8cb7ca718ae0c779b3f9cd0f87171b",
+    "bytes": 125831
+  },
+  {
+    "file": "MouthSide-v-a.png",
+    "language": "English",
+    "view": "side",
+    "sha256": "c728dbd112b8a7da6d96152c382de768e5095d6c05c7781d3d122e1bec209771",
+    "bytes": 130834
+  },
+  {
+    "file": "MouthSide-v-ae.png",
+    "language": "English",
+    "view": "side",
+    "sha256": "1355d04f24479c1834ef9aafbe6978fd72df4e9b383f3613b5bb605a583e83a4",
+    "bytes": 128606
+  },
+  {
+    "file": "MouthSide-v-e.png",
+    "language": "English",
+    "view": "side",
+    "sha256": "4c89463a4d2e52d3425831a4c9dd7f47b2fdfdd8c4acbb6e15eb907c122b9685",
+    "bytes": 135088
+  },
+  {
+    "file": "MouthSide-v-er.png",
+    "language": "English",
+    "view": "side",
+    "sha256": "b83277acaf4322de6554f398c8006feefc91358d541d58c701d0317eb6593ad4",
+    "bytes": 114205
+  },
+  {
+    "file": "MouthSide-v-i.png",
+    "language": "English",
+    "view": "side",
+    "sha256": "3815f773a69c1146fa8362752b729c7914b18aaa4a384dfa7c31ca6d9a134502",
+    "bytes": 109622
+  },
+  {
+    "file": "MouthSide-v-o.png",
+    "language": "English",
+    "view": "side",
+    "sha256": "be8ca3cf651d11da84cdaab4189203b6a600266cb7a61c878da1a1d812565d39",
+    "bytes": 121470
+  },
+  {
+    "file": "MouthSide-v-u.png",
+    "language": "English",
+    "view": "side",
+    "sha256": "52cd4b9a923b4eca37dc0cb020582039c3d066096f0dbbbfeca9abda90a55cfc",
+    "bytes": 120786
+  },
+  {
+    "file": "MouthSide-v.png",
+    "language": "English",
+    "view": "side",
+    "sha256": "ec05ea2f776204b4d53ac2dc46a04b85393152436f9bc28cc9bc8613394a0d25",
+    "bytes": 127099
+  },
+  {
+    "file": "MouthSide-w.png",
+    "language": "English",
+    "view": "side",
+    "sha256": "839b7e08022c8e56752f6784eed3a6eea6d7342b66e0fdd5b97514589db58d96",
+    "bytes": 137284
+  },
+  {
+    "file": "MouthSide-y.png",
+    "language": "English",
+    "view": "side",
+    "sha256": "daee15cf541f6f7c2f0109c705b1f97f796560a3a80c24e16f8a9a8d28cf2606",
+    "bytes": 131660
+  },
+  {
+    "file": "MouthSide-z.png",
+    "language": "English",
+    "view": "side",
+    "sha256": "5b04af0d838536be78e3528bcd0b5ef4f9e4b0c4c3ae621e6fc0b243ed397b92",
+    "bytes": 135082
+  },
+  {
+    "file": "MouthSide-zh.png",
+    "language": "English",
+    "view": "side",
+    "sha256": "ee8d5cd42bdd9cdc8e7ef9e34bec8db7a9105d8cd3253ab6804354421bea69b4",
+    "bytes": 137005
+  },
+  {
+    "file": "MouthSideMandarin-b.png",
+    "language": "Mandarin",
+    "view": "side",
+    "sha256": "f9df86f574257a8ce6024d80b9df756b9a9dfebb6140f728640b4b652194fec7",
+    "bytes": 106845
+  },
+  {
+    "file": "MouthSideMandarin-c.png",
+    "language": "Mandarin",
+    "view": "side",
+    "sha256": "7a4e9abd2a86c273df89478da47121aa488a3c42037f419e6f430c4b8bea294a",
+    "bytes": 106150
+  },
+  {
+    "file": "MouthSideMandarin-ch.png",
+    "language": "Mandarin",
+    "view": "side",
+    "sha256": "aa24be8ba31813a3d06531ced2cc71f8a3a34e889b1eae83bae94135b46fa46f",
+    "bytes": 121160
+  },
+  {
+    "file": "MouthSideMandarin-d.png",
+    "language": "Mandarin",
+    "view": "side",
+    "sha256": "5dacc96d0bfa0e6a90c1b1ed93f60e6e921caa8c94bc1c3597fb7dc42bdf9b00",
+    "bytes": 126662
+  },
+  {
+    "file": "MouthSideMandarin-f.png",
+    "language": "Mandarin",
+    "view": "side",
+    "sha256": "b139303620eeb433e9dddc1fe745441ac7140bf05828ffcf9d34762bd38c7761",
+    "bytes": 101926
+  },
+  {
+    "file": "MouthSideMandarin-g.png",
+    "language": "Mandarin",
+    "view": "side",
+    "sha256": "ea18cfabe68d73bb9ee4f1c6fdee1792665670ac042b76a056a5ec2651069807",
+    "bytes": 120579
+  },
+  {
+    "file": "MouthSideMandarin-h.png",
+    "language": "Mandarin",
+    "view": "side",
+    "sha256": "82c68a9d09e38437ffd1f44f797e5d884c60f73e3bf3320a4b06176156460a6b",
+    "bytes": 122112
+  },
+  {
+    "file": "MouthSideMandarin-j.png",
+    "language": "Mandarin",
+    "view": "side",
+    "sha256": "93a6df965b214939f9a21f34bf3ba888b14b0e4852d389cabd1f5816f5f71ba1",
+    "bytes": 122595
+  },
+  {
+    "file": "MouthSideMandarin-k.png",
+    "language": "Mandarin",
+    "view": "side",
+    "sha256": "136379c7158617c6896ee20126fac03bda793b98340e786d072820bb446052a3",
+    "bytes": 125467
+  },
+  {
+    "file": "MouthSideMandarin-l.png",
+    "language": "Mandarin",
+    "view": "side",
+    "sha256": "080c0d509f45bc51213dba1c2de19e5d900b175577c5cbed8f779287dcd6dbc4",
+    "bytes": 126532
+  },
+  {
+    "file": "MouthSideMandarin-m.png",
+    "language": "Mandarin",
+    "view": "side",
+    "sha256": "ceeb7d42174383d9760b80efdbd031d6b5c3054cb7860deb6fe01c6c227ddb4f",
+    "bytes": 84187
+  },
+  {
+    "file": "MouthSideMandarin-n.png",
+    "language": "Mandarin",
+    "view": "side",
+    "sha256": "13181328a6589ddf40495b6300c284c4badd88393b9d7cbd7f321e964923e302",
+    "bytes": 123537
+  },
+  {
+    "file": "MouthSideMandarin-ng.png",
+    "language": "Mandarin",
+    "view": "side",
+    "sha256": "1dd9ca44d5be89bd60eb662cc9f6a96ba0c561af2e000314911bb7c26467da55",
+    "bytes": 110442
+  },
+  {
+    "file": "MouthSideMandarin-p.png",
+    "language": "Mandarin",
+    "view": "side",
+    "sha256": "8090de63cf53dd621471d76a44746cc78e87db14f854cfa96b5c85d3665e740d",
+    "bytes": 103919
+  },
+  {
+    "file": "MouthSideMandarin-q.png",
+    "language": "Mandarin",
+    "view": "side",
+    "sha256": "96ac809b53c350d418041d8c3fd307f8a26867ac6838c154210cb8d2ca7794cb",
+    "bytes": 124385
+  },
+  {
+    "file": "MouthSideMandarin-r.png",
+    "language": "Mandarin",
+    "view": "side",
+    "sha256": "14da84af0bdaacc9c16f26a72025803d7a8115761662a1b887c186fb93c62a4b",
+    "bytes": 127313
+  },
+  {
+    "file": "MouthSideMandarin-s.png",
+    "language": "Mandarin",
+    "view": "side",
+    "sha256": "281d96991f4f1ff14d27cfc52150cd75ba70b120387a4c54a8e37a4de4b80de5",
+    "bytes": 102026
+  },
+  {
+    "file": "MouthSideMandarin-sh.png",
+    "language": "Mandarin",
+    "view": "side",
+    "sha256": "e503297ab53e178bd5c12050297aa8bb04af5f473672eab0b7abde2707bca1c3",
+    "bytes": 124179
+  },
+  {
+    "file": "MouthSideMandarin-t.png",
+    "language": "Mandarin",
+    "view": "side",
+    "sha256": "ff8dbecbb08fe2b0b038b74a523e21a53c8f93b804713d975deae4bf4ab4a238",
+    "bytes": 125925
+  },
+  {
+    "file": "MouthSideMandarin-v-a.png",
+    "language": "Mandarin",
+    "view": "side",
+    "sha256": "0c6595be6d7325c4de48c5b6920927bb1ba342601baaf93f78af54e8b34dd127",
+    "bytes": 117386
+  },
+  {
+    "file": "MouthSideMandarin-v-e.png",
+    "language": "Mandarin",
+    "view": "side",
+    "sha256": "3ecd48c64997f84e10bf60c079f391a894d97f2d5751307f7250081994522816",
+    "bytes": 115088
+  },
+  {
+    "file": "MouthSideMandarin-v-er.png",
+    "language": "Mandarin",
+    "view": "side",
+    "sha256": "6582edd3c33f29630d5427660e740d0b5c1e522ac8396fb65289622d87f6d178",
+    "bytes": 113681
+  },
+  {
+    "file": "MouthSideMandarin-v-i.png",
+    "language": "Mandarin",
+    "view": "side",
+    "sha256": "da046e8702e6321f477521258f8b5e500f432471c7d40a955dcfd2c3502db260",
+    "bytes": 117140
+  },
+  {
+    "file": "MouthSideMandarin-v-o.png",
+    "language": "Mandarin",
+    "view": "side",
+    "sha256": "9d6b43bdc6feca7ba3422d3f49ad8e6bb3fcdca86692313593fca3d65916840a",
+    "bytes": 83524
+  },
+  {
+    "file": "MouthSideMandarin-v-u.png",
+    "language": "Mandarin",
+    "view": "side",
+    "sha256": "3c2db937a64c6b1f92dc03000ab9691adfc43917d1644015a578f4169905f089",
+    "bytes": 102759
+  },
+  {
+    "file": "MouthSideMandarin-v-v.png",
+    "language": "Mandarin",
+    "view": "side",
+    "sha256": "e070e676b1d654175ef9dd9e6d07aaad2a3362499320b9188182caa9b7b2978f",
+    "bytes": 119900
+  },
+  {
+    "file": "MouthSideMandarin-w.png",
+    "language": "Mandarin",
+    "view": "side",
+    "sha256": "f8fd3626b2589c796cc6b9629449c9f36a60a6ca2b7221d7587deaf5d9356542",
+    "bytes": 109044
+  },
+  {
+    "file": "MouthSideMandarin-x.png",
+    "language": "Mandarin",
+    "view": "side",
+    "sha256": "d131f7be4874c650ff25423ca48ea728143e04af98184cb556cc2a2b2a57a8b8",
+    "bytes": 124256
+  },
+  {
+    "file": "MouthSideMandarin-y.png",
+    "language": "Mandarin",
+    "view": "side",
+    "sha256": "f2f731860ed1c50474e79c0fedf108cd39f9184b54d700a0d51e335243656dbe",
+    "bytes": 106051
+  },
+  {
+    "file": "MouthSideMandarin-z.png",
+    "language": "Mandarin",
+    "view": "side",
+    "sha256": "2559679f6f0b13d7e3423fe76c5ac7828850d68cfdac31e9655eff7bd51c52e8",
+    "bytes": 127692
+  },
+  {
+    "file": "MouthSideMandarin-zh.png",
+    "language": "Mandarin",
+    "view": "side",
+    "sha256": "0ae389dc50ae709bfad7e2691e7932f96915c7743fb3a20f0728412059d1e613",
+    "bytes": 119017
+  }
+]

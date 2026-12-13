@@ -1,0 +1,280 @@
+[
+  {
+    "prefix": "front_words_A",
+    "expected": [
+      "moon",
+      "pie",
+      "boy",
+      "fish"
+    ],
+    "transcript": "moon  pie  boy  fish",
+    "detectedWords": [
+      "moon",
+      "pie",
+      "boy",
+      "fish"
+    ],
+    "expectedPresent": [
+      "moon",
+      "pie",
+      "boy",
+      "fish"
+    ],
+    "allExpectedPresent": true
+  },
+  {
+    "prefix": "front_words_B",
+    "expected": [
+      "van",
+      "think",
+      "this",
+      "tea"
+    ],
+    "transcript": "van  think  this  tea",
+    "detectedWords": [
+      "van",
+      "think",
+      "this",
+      "tea"
+    ],
+    "expectedPresent": [
+      "van",
+      "think",
+      "this",
+      "tea"
+    ],
+    "allExpectedPresent": true
+  },
+  {
+    "prefix": "front_words_C",
+    "expected": [
+      "dog",
+      "no",
+      "lip",
+      "red"
+    ],
+    "transcript": "dog  no  lip  red",
+    "detectedWords": [
+      "dog",
+      "no",
+      "lip",
+      "red"
+    ],
+    "expectedPresent": [
+      "dog",
+      "no",
+      "lip",
+      "red"
+    ],
+    "allExpectedPresent": true
+  },
+  {
+    "prefix": "front_words_D",
+    "expected": [
+      "cat",
+      "go",
+      "sing",
+      "hat"
+    ],
+    "transcript": "cat go  sing hat",
+    "detectedWords": [
+      "cat",
+      "go",
+      "sing",
+      "hat"
+    ],
+    "expectedPresent": [
+      "cat",
+      "go",
+      "sing",
+      "hat"
+    ],
+    "allExpectedPresent": true
+  },
+  {
+    "prefix": "front_words_E",
+    "expected": [
+      "sun",
+      "zoo",
+      "shoe",
+      "vision"
+    ],
+    "transcript": "sun  zoo  shoe  vision",
+    "detectedWords": [
+      "sun",
+      "zoo",
+      "shoe",
+      "vision"
+    ],
+    "expectedPresent": [
+      "sun",
+      "zoo",
+      "shoe",
+      "vision"
+    ],
+    "allExpectedPresent": true
+  },
+  {
+    "prefix": "front_words_F",
+    "expected": [
+      "chair",
+      "judge",
+      "water",
+      "yes"
+    ],
+    "transcript": "chair  judge  water  yes",
+    "detectedWords": [
+      "chair",
+      "judge",
+      "water",
+      "yes"
+    ],
+    "expectedPresent": [
+      "chair",
+      "judge",
+      "water",
+      "yes"
+    ],
+    "allExpectedPresent": true
+  },
+  {
+    "prefix": "side_words_A",
+    "expected": [
+      "moon",
+      "pie",
+      "boy",
+      "fish"
+    ],
+    "transcript": "moon  pie  boy  boy  fish",
+    "detectedWords": [
+      "moon",
+      "pie",
+      "boy",
+      "boy",
+      "fish"
+    ],
+    "expectedPresent": [
+      "moon",
+      "pie",
+      "boy",
+      "fish"
+    ],
+    "allExpectedPresent": true
+  },
+  {
+    "prefix": "side_words_B_notext",
+    "expected": [
+      "van",
+      "think",
+      "this",
+      "tea"
+    ],
+    "transcript": "van  think  this  this  tea",
+    "detectedWords": [
+      "van",
+      "think",
+      "this",
+      "this",
+      "tea"
+    ],
+    "expectedPresent": [
+      "van",
+      "think",
+      "this",
+      "tea"
+    ],
+    "allExpectedPresent": true
+  },
+  {
+    "prefix": "side_words_C",
+    "expected": [
+      "dog",
+      "no",
+      "lip",
+      "red"
+    ],
+    "transcript": "dog  no  lip  red",
+    "detectedWords": [
+      "dog",
+      "no",
+      "lip",
+      "red"
+    ],
+    "expectedPresent": [
+      "dog",
+      "no",
+      "lip",
+      "red"
+    ],
+    "allExpectedPresent": true
+  },
+  {
+    "prefix": "side_words_D_again",
+    "expected": [
+      "cat",
+      "again",
+      "sing",
+      "hat"
+    ],
+    "transcript": "cat  again  sing  hat",
+    "detectedWords": [
+      "cat",
+      "again",
+      "sing",
+      "hat"
+    ],
+    "expectedPresent": [
+      "cat",
+      "again",
+      "sing",
+      "hat"
+    ],
+    "allExpectedPresent": true
+  },
+  {
+    "prefix": "side_words_E",
+    "expected": [
+      "sun",
+      "zoo",
+      "shoe",
+      "vision"
+    ],
+    "transcript": "sun  zoo  shoe  vision",
+    "detectedWords": [
+      "sun",
+      "zoo",
+      "shoe",
+      "vision"
+    ],
+    "expectedPresent": [
+      "sun",
+      "zoo",
+      "shoe",
+      "vision"
+    ],
+    "allExpectedPresent": true
+  },
+  {
+    "prefix": "side_words_F",
+    "expected": [
+      "chair",
+      "judge",
+      "water",
+      "yes"
+    ],
+    "transcript": "chair  judge  water  yes",
+    "detectedWords": [
+      "chair",
+      "judge",
+      "water",
+      "yes"
+    ],
+    "expectedPresent": [
+      "chair",
+      "judge",
+      "water",
+      "yes"
+    ],
+    "allExpectedPresent": true
+  }
+]

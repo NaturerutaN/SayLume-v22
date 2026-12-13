@@ -1,0 +1,109 @@
+name: SayLume v22 iOS Free Build
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: macos-15
+    timeout-minutes: 30
+
+    env:
+      PROJECT: SayLume.xcodeproj
+      SCHEME: SayLume
+
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Show toolchain
+        run: |
+          xcodebuild -version
+          swift --version
+
+      - name: Validate project
+        run: xcodebuild -list -project "$PROJECT"
+
+      - name: Build simulator app
+        run: |
+          set -euo pipefail
+          mkdir -p artifacts
+          xcodebuild \
+            -project "$PROJECT" \
+            -scheme "$SCHEME" \
+            -configuration Debug \
+            -sdk iphonesimulator \
+            -destination "generic/platform=iOS Simulator" \
+            -derivedDataPath .build/simulator \
+            CODE_SIGNING_ALLOWED=NO \
+            clean build 2>&1 | tee build-simulator.log
+
+          APP_PATH="$(
+            find .build/simulator/Build/Products/Debug-iphonesimulator \
+              -maxdepth 1 -name '*.app' -type d -print -quit
+          )"
+          test -n "$APP_PATH"
+          ditto -c -k --sequesterRsrc --keepParent \
+            "$APP_PATH" artifacts/SayLume-v22-simulator.zip
+
+      - name: Build unsigned iPhone app
+        run: |
+          set -euo pipefail
+          xcodebuild \
+            -project "$PROJECT" \
+            -scheme "$SCHEME" \
+            -configuration Release \
+            -sdk iphoneos \
+            -destination "generic/platform=iOS" \
+            -derivedDataPath .build/device \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            build 2>&1 | tee build-device.log
+
+          DEVICE_APP_PATH="$(
+            find .build/device/Build/Products/Release-iphoneos \
+              -maxdepth 1 -name '*.app' -type d -print -quit
+          )"
+          test -n "$DEVICE_APP_PATH"
+          xcrun lipo -info "$DEVICE_APP_PATH/SayLume"
+          mkdir -p artifacts/Payload
+          cp -R "$DEVICE_APP_PATH" artifacts/Payload/
+          (
+            cd artifacts
+            zip -qry SayLume-v22-unsigned.ipa Payload
+            unzip -l SayLume-v22-unsigned.ipa | head -40
+          )
+
+      - name: Summarise errors
+        if: always()
+        run: |
+          for log in build-simulator.log build-device.log; do
+            test -f "$log" || continue
+            grep -n "error:" "$log" || echo "$log: no errors"
+            grep -n "BUILD SUCCEEDED" "$log" || true
+          done
+
+      - name: Upload IPA
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: SayLume-v22-iOS-Free
+          if-no-files-found: warn
+          path: |
+            artifacts/SayLume-v22-unsigned.ipa
+            artifacts/SayLume-v22-simulator.zip
+
+      - name: Upload logs
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: SayLume-v22-build-logs
+          if-no-files-found: warn
+          path: |
+            build-simulator.log
+            build-device.log

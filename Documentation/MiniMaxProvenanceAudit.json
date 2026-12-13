@@ -1,0 +1,5009 @@
+{
+  "assetCount": 124,
+  "sourceGroupCount": 27,
+  "allSourceMetadataMiniMax": true,
+  "metadata": {
+    "front_mandarin_1": {
+      "frameCount": 226,
+      "audioCount": 1,
+      "model": "MiniMax-H3\\minimax_h3_fl2va_pruned_w6a8.safetensors",
+      "lora": "MiniMax-H3\\minimax_h3_turbo_v4_step600_ema.safetensors",
+      "isMiniMax": true
+    },
+    "front_mandarin_2": {
+      "frameCount": 226,
+      "audioCount": 1,
+      "model": "MiniMax-H3\\minimax_h3_fl2va_pruned_w6a8.safetensors",
+      "lora": "MiniMax-H3\\minimax_h3_turbo_v4_step600_ema.safetensors",
+      "isMiniMax": true
+    },
+    "front_mandarin_3": {
+      "frameCount": 226,
+      "audioCount": 1,
+      "model": "MiniMax-H3\\minimax_h3_fl2va_pruned_w6a8.safetensors",
+      "lora": "MiniMax-H3\\minimax_h3_turbo_v4_step600_ema.safetensors",
+      "isMiniMax": true
+    },
+    "front_mandarin_ng": {
+      "frameCount": 226,
+      "audioCount": 1,
+      "model": "MiniMax-H3\\minimax_h3_fl2va_pruned_w6a8.safetensors",
+      "lora": "MiniMax-H3\\minimax_h3_turbo_v4_step600_ema.safetensors",
+      "isMiniMax": true
+    },
+    "front_mandarin_vowels_1": {
+      "frameCount": 226,
+      "audioCount": 1,
+      "model": "MiniMax-H3\\minimax_h3_fl2va_pruned_w6a8.safetensors",
+      "lora": "MiniMax-H3\\minimax_h3_turbo_v4_step600_ema.safetensors",
+      "isMiniMax": true
+    },
+    "front_mandarin_vowels_2": {
+      "frameCount": 226,
+      "audioCount": 1,
+      "model": "MiniMax-H3\\minimax_h3_fl2va_pruned_w6a8.safetensors",
+      "lora": "MiniMax-H3\\minimax_h3_turbo_v4_step600_ema.safetensors",
+      "isMiniMax": true
+    },
+    "front_words_A": {
+      "frameCount": 226,
+      "audioCount": 1,
+      "model": "MiniMax-H3\\minimax_h3_fl2va_pruned_w6a8.safetensors",
+      "lora": "MiniMax-H3\\minimax_h3_turbo_v4_step600_ema.safetensors",
+      "isMiniMax": true
+    },
+    "front_words_B": {
+      "frameCount": 226,
+      "audioCount": 1,
+      "model": "MiniMax-H3\\minimax_h3_fl2va_pruned_w6a8.safetensors",
+      "lora": "MiniMax-H3\\minimax_h3_turbo_v4_step600_ema.safetensors",
+      "isMiniMax": true
+    },
+    "front_words_C": {
+      "frameCount": 226,
+      "audioCount": 1,
+      "model": "MiniMax-H3\\minimax_h3_fl2va_pruned_w6a8.safetensors",
+      "lora": "MiniMax-H3\\minimax_h3_turbo_v4_step600_ema.safetensors",
+      "isMiniMax": true
+    },
+    "front_words_D": {
+      "frameCount": 226,
+      "audioCount": 1,
+      "model": "MiniMax-H3\\minimax_h3_fl2va_pruned_w6a8.safetensors",
+      "lora": "MiniMax-H3\\minimax_h3_turbo_v4_step600_ema.safetensors",
+      "isMiniMax": true
+    },
+    "front_words_E": {
+      "frameCount": 226,
+      "audioCount": 1,
+      "model": "MiniMax-H3\\minimax_h3_fl2va_pruned_w6a8.safetensors",
+      "lora": "MiniMax-H3\\minimax_h3_turbo_v4_step600_ema.safetensors",
+      "isMiniMax": true
+    },
+    "front_words_F": {
+      "frameCount": 226,
+      "audioCount": 1,
+      "model": "MiniMax-H3\\minimax_h3_fl2va_pruned_w6a8.safetensors",
+      "lora": "MiniMax-H3\\minimax_h3_turbo_v4_step600_ema.safetensors",
+      "isMiniMax": true
+    },
+    "side_mandarin_2": {
+      "frameCount": 226,
+      "audioCount": 1,
+      "model": "MiniMax-H3\\minimax_h3_fl2va_pruned_w6a8.safetensors",
+      "lora": "MiniMax-H3\\minimax_h3_turbo_v4_step600_ema.safetensors",
+      "isMiniMax": true
+    },
+    "side_mandarin_3": {
+      "frameCount": 226,
+      "audioCount": 1,
+      "model": "MiniMax-H3\\minimax_h3_fl2va_pruned_w6a8.safetensors",
+      "lora": "MiniMax-H3\\minimax_h3_turbo_v4_step600_ema.safetensors",
+      "isMiniMax": true
+    },
+    "side_mandarin_clean_A": {
+      "frameCount": 226,
+      "audioCount": 1,
+      "model": "MiniMax-H3\\minimax_h3_fl2va_pruned_w6a8.safetensors",
+      "lora": "MiniMax-H3\\minimax_h3_turbo_v4_step600_ema.safetensors",
+      "isMiniMax": true
+    },
+    "side_mandarin_clean_B": {
+      "frameCount": 226,
+      "audioCount": 1,
+      "model": "MiniMax-H3\\minimax_h3_fl2va_pruned_w6a8.safetensors",
+      "lora": "MiniMax-H3\\minimax_h3_turbo_v4_step600_ema.safetensors",
+      "isMiniMax": true
+    },
+    "side_mandarin_clean_E": {
+      "frameCount": 226,
+      "audioCount": 1,
+      "model": "MiniMax-H3\\minimax_h3_fl2va_pruned_w6a8.safetensors",
+      "lora": "MiniMax-H3\\minimax_h3_turbo_v4_step600_ema.safetensors",
+      "isMiniMax": true
+    },
+    "side_mandarin_clean_F": {
+      "frameCount": 226,
+      "audioCount": 1,
+      "model": "MiniMax-H3\\minimax_h3_fl2va_pruned_w6a8.safetensors",
+      "lora": "MiniMax-H3\\minimax_h3_turbo_v4_step600_ema.safetensors",
+      "isMiniMax": true
+    },
+    "side_mandarin_ng": {
+      "frameCount": 226,
+      "audioCount": 1,
+      "model": "MiniMax-H3\\minimax_h3_fl2va_pruned_w6a8.safetensors",
+      "lora": "MiniMax-H3\\minimax_h3_turbo_v4_step600_ema.safetensors",
+      "isMiniMax": true
+    },
+    "side_mandarin_vowels_1": {
+      "frameCount": 226,
+      "audioCount": 1,
+      "model": "MiniMax-H3\\minimax_h3_fl2va_pruned_w6a8.safetensors",
+      "lora": "MiniMax-H3\\minimax_h3_turbo_v4_step600_ema.safetensors",
+      "isMiniMax": true
+    },
+    "side_mandarin_vowels_2": {
+      "frameCount": 226,
+      "audioCount": 1,
+      "model": "MiniMax-H3\\minimax_h3_fl2va_pruned_w6a8.safetensors",
+      "lora": "MiniMax-H3\\minimax_h3_turbo_v4_step600_ema.safetensors",
+      "isMiniMax": true
+    },
+    "side_words_A": {
+      "frameCount": 226,
+      "audioCount": 1,
+      "model": "MiniMax-H3\\minimax_h3_fl2va_pruned_w6a8.safetensors",
+      "lora": "MiniMax-H3\\minimax_h3_turbo_v4_step600_ema.safetensors",
+      "isMiniMax": true
+    },
+    "side_words_B_notext": {
+      "frameCount": 226,
+      "audioCount": 1,
+      "model": "MiniMax-H3\\minimax_h3_fl2va_pruned_w6a8.safetensors",
+      "lora": "MiniMax-H3\\minimax_h3_turbo_v4_step600_ema.safetensors",
+      "isMiniMax": true
+    },
+    "side_words_C": {
+      "frameCount": 226,
+      "audioCount": 1,
+      "model": "MiniMax-H3\\minimax_h3_fl2va_pruned_w6a8.safetensors",
+      "lora": "MiniMax-H3\\minimax_h3_turbo_v4_step600_ema.safetensors",
+      "isMiniMax": true
+    },
+    "side_words_D_again": {
+      "frameCount": 226,
+      "audioCount": 1,
+      "model": "MiniMax-H3\\minimax_h3_fl2va_pruned_w6a8.safetensors",
+      "lora": "MiniMax-H3\\minimax_h3_turbo_v4_step600_ema.safetensors",
+      "isMiniMax": true
+    },
+    "side_words_E": {
+      "frameCount": 226,
+      "audioCount": 1,
+      "model": "MiniMax-H3\\minimax_h3_fl2va_pruned_w6a8.safetensors",
+      "lora": "MiniMax-H3\\minimax_h3_turbo_v4_step600_ema.safetensors",
+      "isMiniMax": true
+    },
+    "side_words_F": {
+      "frameCount": 226,
+      "audioCount": 1,
+      "model": "MiniMax-H3\\minimax_h3_fl2va_pruned_w6a8.safetensors",
+      "lora": "MiniMax-H3\\minimax_h3_turbo_v4_step600_ema.safetensors",
+      "isMiniMax": true
+    }
+  },
+  "worstSourceMatch": 5.3,
+  "assets": [
+    {
+      "orientation": "front",
+      "language": "english",
+      "phoneme": "b",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFront-b.imageset\\MouthFront-b.png",
+      "sourceGroup": "front_words_A",
+      "rawSourceGroup": "front_words_A",
+      "declaredFrames": [
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136
+      ],
+      "bestRawFrames": [
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.704,
+        1.701,
+        1.686,
+        1.676,
+        1.677,
+        1.694,
+        1.705,
+        1.697
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "english",
+      "phoneme": "ch",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFront-ch.imageset\\MouthFront-ch.png",
+      "sourceGroup": "front_words_F",
+      "rawSourceGroup": "front_words_F",
+      "declaredFrames": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "bestRawFrames": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.898,
+        1.875,
+        1.9,
+        1.898,
+        1.886,
+        1.875,
+        1.899,
+        1.91
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "english",
+      "phoneme": "d",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFront-d.imageset\\MouthFront-d.png",
+      "sourceGroup": "front_words_C",
+      "rawSourceGroup": "front_words_C",
+      "declaredFrames": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "bestRawFrames": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.6,
+        1.586,
+        1.587,
+        1.633,
+        1.684,
+        1.669,
+        1.663,
+        1.655
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "english",
+      "phoneme": "dh",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFront-dh.imageset\\MouthFront-dh.png",
+      "sourceGroup": "front_words_B",
+      "rawSourceGroup": "front_words_B",
+      "declaredFrames": [
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124
+      ],
+      "bestRawFrames": [
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.964,
+        1.968,
+        1.961,
+        1.952,
+        1.949,
+        1.934,
+        1.942,
+        1.955
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "english",
+      "phoneme": "f",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFront-f.imageset\\MouthFront-f.png",
+      "sourceGroup": "front_words_A",
+      "rawSourceGroup": "front_words_A",
+      "declaredFrames": [
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194
+      ],
+      "bestRawFrames": [
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.68,
+        1.655,
+        1.628,
+        1.633,
+        1.652,
+        1.646,
+        1.667,
+        1.653
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "english",
+      "phoneme": "g",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFront-g.imageset\\MouthFront-g.png",
+      "sourceGroup": "front_words_D",
+      "rawSourceGroup": "front_words_D",
+      "declaredFrames": [
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77
+      ],
+      "bestRawFrames": [
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.699,
+        1.694,
+        1.714,
+        1.703,
+        1.71,
+        1.699,
+        1.72,
+        1.713
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "english",
+      "phoneme": "h",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFront-h.imageset\\MouthFront-h.png",
+      "sourceGroup": "front_words_D",
+      "rawSourceGroup": "front_words_D",
+      "declaredFrames": [
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190
+      ],
+      "bestRawFrames": [
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.777,
+        1.802,
+        1.833,
+        1.842,
+        1.829,
+        1.816,
+        1.821,
+        1.77
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "english",
+      "phoneme": "jh",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFront-jh.imageset\\MouthFront-jh.png",
+      "sourceGroup": "front_words_F",
+      "rawSourceGroup": "front_words_F",
+      "declaredFrames": [
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69
+      ],
+      "bestRawFrames": [
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.881,
+        1.877,
+        1.872,
+        1.874,
+        1.889,
+        1.894,
+        1.859,
+        1.877
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "english",
+      "phoneme": "k",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFront-k.imageset\\MouthFront-k.png",
+      "sourceGroup": "front_words_D",
+      "rawSourceGroup": "front_words_D",
+      "declaredFrames": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "bestRawFrames": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.697,
+        1.703,
+        1.724,
+        1.737,
+        1.713,
+        1.761,
+        1.762,
+        1.757
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "english",
+      "phoneme": "l",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFront-l.imageset\\MouthFront-l.png",
+      "sourceGroup": "front_words_C",
+      "rawSourceGroup": "front_words_C",
+      "declaredFrames": [
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130
+      ],
+      "bestRawFrames": [
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.681,
+        1.674,
+        1.659,
+        1.663,
+        1.66,
+        1.66,
+        1.639,
+        1.669
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "english",
+      "phoneme": "m",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFront-m.imageset\\MouthFront-m.png",
+      "sourceGroup": "front_words_A",
+      "rawSourceGroup": "front_words_A",
+      "declaredFrames": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "bestRawFrames": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.668,
+        1.653,
+        1.664,
+        1.664,
+        1.641,
+        1.624,
+        1.624,
+        1.633
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "english",
+      "phoneme": "n",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFront-n.imageset\\MouthFront-n.png",
+      "sourceGroup": "front_words_C",
+      "rawSourceGroup": "front_words_C",
+      "declaredFrames": [
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72
+      ],
+      "bestRawFrames": [
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.655,
+        1.657,
+        1.656,
+        1.656,
+        1.621,
+        1.633,
+        1.731,
+        1.735
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "english",
+      "phoneme": "ng",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFront-ng.imageset\\MouthFront-ng.png",
+      "sourceGroup": "front_words_D",
+      "rawSourceGroup": "front_words_D",
+      "declaredFrames": [
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151
+      ],
+      "bestRawFrames": [
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.706,
+        1.71,
+        1.713,
+        1.711,
+        1.714,
+        1.719,
+        1.724,
+        1.724
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "english",
+      "phoneme": "p",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFront-p.imageset\\MouthFront-p.png",
+      "sourceGroup": "front_words_A",
+      "rawSourceGroup": "front_words_A",
+      "declaredFrames": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71
+      ],
+      "bestRawFrames": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.66,
+        1.676,
+        1.647,
+        1.659,
+        1.662,
+        1.689,
+        1.723,
+        1.708
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "english",
+      "phoneme": "r",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFront-r.imageset\\MouthFront-r.png",
+      "sourceGroup": "front_words_C",
+      "rawSourceGroup": "front_words_C",
+      "declaredFrames": [
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199
+      ],
+      "bestRawFrames": [
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.652,
+        1.642,
+        1.644,
+        1.663,
+        1.641,
+        1.572,
+        1.654,
+        1.654
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "english",
+      "phoneme": "s",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFront-s.imageset\\MouthFront-s.png",
+      "sourceGroup": "front_words_E",
+      "rawSourceGroup": "front_words_E",
+      "declaredFrames": [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "bestRawFrames": [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.655,
+        1.654,
+        1.645,
+        1.646,
+        1.652,
+        1.647,
+        1.643,
+        1.642
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "english",
+      "phoneme": "sh",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFront-sh.imageset\\MouthFront-sh.png",
+      "sourceGroup": "front_words_E",
+      "rawSourceGroup": "front_words_E",
+      "declaredFrames": [
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134
+      ],
+      "bestRawFrames": [
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.628,
+        1.618,
+        1.639,
+        1.627,
+        1.619,
+        1.627,
+        1.624,
+        1.616
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "english",
+      "phoneme": "t",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFront-t.imageset\\MouthFront-t.png",
+      "sourceGroup": "front_words_B",
+      "rawSourceGroup": "front_words_B",
+      "declaredFrames": [
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184
+      ],
+      "bestRawFrames": [
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.959,
+        1.958,
+        1.939,
+        1.938,
+        1.938,
+        1.934,
+        1.932,
+        1.951
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "english",
+      "phoneme": "th",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFront-th.imageset\\MouthFront-th.png",
+      "sourceGroup": "front_words_B",
+      "rawSourceGroup": "front_words_B",
+      "declaredFrames": [
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73
+      ],
+      "bestRawFrames": [
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.934,
+        1.94,
+        1.941,
+        1.972,
+        1.977,
+        1.963,
+        1.959,
+        1.958
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "english",
+      "phoneme": "v",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFront-v.imageset\\MouthFront-v.png",
+      "sourceGroup": "front_words_B",
+      "rawSourceGroup": "front_words_B",
+      "declaredFrames": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "bestRawFrames": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.983,
+        1.965,
+        1.947,
+        1.929,
+        1.907,
+        1.869,
+        1.975,
+        1.983
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "english",
+      "phoneme": "v-a",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFront-v-a.imageset\\MouthFront-v-a.png",
+      "sourceGroup": "front_words_E",
+      "rawSourceGroup": "front_words_E",
+      "declaredFrames": [
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "bestRawFrames": [
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.657,
+        1.647,
+        1.642,
+        1.634,
+        1.656,
+        1.638,
+        1.667,
+        1.651
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "english",
+      "phoneme": "v-ae",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFront-v-ae.imageset\\MouthFront-v-ae.png",
+      "sourceGroup": "front_words_D",
+      "rawSourceGroup": "front_words_D",
+      "declaredFrames": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "bestRawFrames": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.763,
+        1.735,
+        1.77,
+        1.77,
+        1.766,
+        1.757,
+        1.749,
+        1.743
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "english",
+      "phoneme": "v-e",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFront-v-e.imageset\\MouthFront-v-e.png",
+      "sourceGroup": "front_words_C",
+      "rawSourceGroup": "front_words_C",
+      "declaredFrames": [
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205
+      ],
+      "bestRawFrames": [
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.671,
+        1.625,
+        1.629,
+        1.665,
+        1.66,
+        1.669,
+        1.656,
+        1.62
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "english",
+      "phoneme": "v-er",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFront-v-er.imageset\\MouthFront-v-er.png",
+      "sourceGroup": "front_words_F",
+      "rawSourceGroup": "front_words_F",
+      "declaredFrames": [
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139
+      ],
+      "bestRawFrames": [
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.954,
+        1.949,
+        1.964,
+        1.969,
+        1.942,
+        1.919,
+        1.929,
+        1.922
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "english",
+      "phoneme": "v-i",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFront-v-i.imageset\\MouthFront-v-i.png",
+      "sourceGroup": "front_words_B",
+      "rawSourceGroup": "front_words_B",
+      "declaredFrames": [
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188
+      ],
+      "bestRawFrames": [
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.933,
+        1.932,
+        1.929,
+        1.947,
+        1.952,
+        1.944,
+        1.952,
+        1.907
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "english",
+      "phoneme": "v-o",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFront-v-o.imageset\\MouthFront-v-o.png",
+      "sourceGroup": "front_words_C",
+      "rawSourceGroup": "front_words_C",
+      "declaredFrames": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "bestRawFrames": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.791,
+        1.765,
+        1.75,
+        1.734,
+        1.689,
+        1.691,
+        1.641,
+        1.609
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "english",
+      "phoneme": "v-u",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFront-v-u.imageset\\MouthFront-v-u.png",
+      "sourceGroup": "front_words_A",
+      "rawSourceGroup": "front_words_A",
+      "declaredFrames": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "bestRawFrames": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.614,
+        1.62,
+        1.6,
+        1.584,
+        1.586,
+        1.592,
+        1.596,
+        1.6
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "english",
+      "phoneme": "w",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFront-w.imageset\\MouthFront-w.png",
+      "sourceGroup": "front_words_F",
+      "rawSourceGroup": "front_words_F",
+      "declaredFrames": [
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124
+      ],
+      "bestRawFrames": [
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.988,
+        1.999,
+        1.991,
+        1.933,
+        1.956,
+        1.969,
+        1.994,
+        1.969
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "english",
+      "phoneme": "y",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFront-y.imageset\\MouthFront-y.png",
+      "sourceGroup": "front_words_F",
+      "rawSourceGroup": "front_words_F",
+      "declaredFrames": [
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183
+      ],
+      "bestRawFrames": [
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.964,
+        1.97,
+        1.974,
+        1.981,
+        1.98,
+        1.994,
+        2.009,
+        2.009
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "english",
+      "phoneme": "z",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFront-z.imageset\\MouthFront-z.png",
+      "sourceGroup": "front_words_E",
+      "rawSourceGroup": "front_words_E",
+      "declaredFrames": [
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73
+      ],
+      "bestRawFrames": [
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.644,
+        1.643,
+        1.632,
+        1.598,
+        1.627,
+        1.61,
+        1.626,
+        1.635
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "english",
+      "phoneme": "zh",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFront-zh.imageset\\MouthFront-zh.png",
+      "sourceGroup": "front_words_E",
+      "rawSourceGroup": "front_words_E",
+      "declaredFrames": [
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206
+      ],
+      "bestRawFrames": [
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.703,
+        1.706,
+        1.712,
+        1.716,
+        1.723,
+        1.728,
+        1.718,
+        1.73
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "mandarin",
+      "phoneme": "b",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFrontMandarin-b.imageset\\MouthFrontMandarin-b.png",
+      "sourceGroup": "front_mandarin_1",
+      "rawSourceGroup": "front_mandarin_1",
+      "declaredFrames": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "bestRawFrames": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.615,
+        1.58,
+        1.588,
+        1.63,
+        1.62,
+        1.606,
+        1.624,
+        1.633
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "mandarin",
+      "phoneme": "c",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFrontMandarin-c.imageset\\MouthFrontMandarin-c.png",
+      "sourceGroup": "front_mandarin_3",
+      "rawSourceGroup": "front_mandarin_3",
+      "declaredFrames": [
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108
+      ],
+      "bestRawFrames": [
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.686,
+        1.681,
+        1.692,
+        1.692,
+        1.685,
+        1.677,
+        1.691,
+        1.69
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "mandarin",
+      "phoneme": "ch",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFrontMandarin-ch.imageset\\MouthFrontMandarin-ch.png",
+      "sourceGroup": "front_mandarin_2",
+      "rawSourceGroup": "front_mandarin_2",
+      "declaredFrames": [
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213
+      ],
+      "bestRawFrames": [
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.865,
+        1.851,
+        1.845,
+        1.835,
+        1.85,
+        1.83,
+        1.831,
+        1.828
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "mandarin",
+      "phoneme": "d",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFrontMandarin-d.imageset\\MouthFrontMandarin-d.png",
+      "sourceGroup": "front_mandarin_1",
+      "rawSourceGroup": "front_mandarin_1",
+      "declaredFrames": [
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134
+      ],
+      "bestRawFrames": [
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.646,
+        1.648,
+        1.673,
+        1.681,
+        1.677,
+        1.67,
+        1.685,
+        1.682
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "mandarin",
+      "phoneme": "f",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFrontMandarin-f.imageset\\MouthFrontMandarin-f.png",
+      "sourceGroup": "front_mandarin_1",
+      "rawSourceGroup": "front_mandarin_1",
+      "declaredFrames": [
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112
+      ],
+      "bestRawFrames": [
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.69,
+        1.688,
+        1.685,
+        1.66,
+        1.674,
+        1.675,
+        1.673,
+        1.693
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "mandarin",
+      "phoneme": "g",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFrontMandarin-g.imageset\\MouthFrontMandarin-g.png",
+      "sourceGroup": "front_mandarin_2",
+      "rawSourceGroup": "front_mandarin_2",
+      "declaredFrames": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "bestRawFrames": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.683,
+        1.684,
+        1.685,
+        1.688,
+        1.679,
+        1.688,
+        1.681,
+        1.696
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "mandarin",
+      "phoneme": "h",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFrontMandarin-h.imageset\\MouthFrontMandarin-h.png",
+      "sourceGroup": "front_mandarin_2",
+      "rawSourceGroup": "front_mandarin_2",
+      "declaredFrames": [
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58
+      ],
+      "bestRawFrames": [
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.751,
+        1.731,
+        1.721,
+        1.717,
+        1.723,
+        1.722,
+        1.715,
+        1.731
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "mandarin",
+      "phoneme": "j",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFrontMandarin-j.imageset\\MouthFrontMandarin-j.png",
+      "sourceGroup": "front_mandarin_2",
+      "rawSourceGroup": "front_mandarin_2",
+      "declaredFrames": [
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82
+      ],
+      "bestRawFrames": [
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.778,
+        1.779,
+        1.786,
+        1.802,
+        1.8,
+        1.806,
+        1.799,
+        1.84
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "mandarin",
+      "phoneme": "k",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFrontMandarin-k.imageset\\MouthFrontMandarin-k.png",
+      "sourceGroup": "front_mandarin_2",
+      "rawSourceGroup": "front_mandarin_2",
+      "declaredFrames": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "bestRawFrames": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.682,
+        1.691,
+        1.683,
+        1.736,
+        1.724,
+        1.735,
+        1.727,
+        1.684
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "mandarin",
+      "phoneme": "l",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFrontMandarin-l.imageset\\MouthFrontMandarin-l.png",
+      "sourceGroup": "front_mandarin_1",
+      "rawSourceGroup": "front_mandarin_1",
+      "declaredFrames": [
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211
+      ],
+      "bestRawFrames": [
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.685,
+        1.68,
+        1.691,
+        1.673,
+        1.671,
+        1.671,
+        1.696,
+        1.667
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "mandarin",
+      "phoneme": "m",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFrontMandarin-m.imageset\\MouthFrontMandarin-m.png",
+      "sourceGroup": "front_mandarin_1",
+      "rawSourceGroup": "front_mandarin_1",
+      "declaredFrames": [
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85
+      ],
+      "bestRawFrames": [
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.697,
+        1.683,
+        1.656,
+        1.628,
+        1.661,
+        1.656,
+        1.662,
+        1.665
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "mandarin",
+      "phoneme": "n",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFrontMandarin-n.imageset\\MouthFrontMandarin-n.png",
+      "sourceGroup": "front_mandarin_1",
+      "rawSourceGroup": "front_mandarin_1",
+      "declaredFrames": [
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197
+      ],
+      "bestRawFrames": [
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.657,
+        1.662,
+        1.666,
+        1.668,
+        1.676,
+        1.662,
+        1.681,
+        1.68
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "mandarin",
+      "phoneme": "ng",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFrontMandarin-ng.imageset\\MouthFrontMandarin-ng.png",
+      "sourceGroup": "front_mandarin_ng",
+      "rawSourceGroup": "front_mandarin_ng",
+      "declaredFrames": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "bestRawFrames": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "roiMeanAbsoluteDifferences": [
+        4.211,
+        3.965,
+        3.65,
+        3.508,
+        3.629,
+        3.492,
+        3.399,
+        3.318
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "mandarin",
+      "phoneme": "p",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFrontMandarin-p.imageset\\MouthFrontMandarin-p.png",
+      "sourceGroup": "front_mandarin_1",
+      "rawSourceGroup": "front_mandarin_1",
+      "declaredFrames": [
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75
+      ],
+      "bestRawFrames": [
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.633,
+        1.636,
+        1.639,
+        1.632,
+        1.643,
+        1.642,
+        1.679,
+        1.661
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "mandarin",
+      "phoneme": "q",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFrontMandarin-q.imageset\\MouthFrontMandarin-q.png",
+      "sourceGroup": "front_mandarin_2",
+      "rawSourceGroup": "front_mandarin_2",
+      "declaredFrames": [
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100
+      ],
+      "bestRawFrames": [
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.808,
+        1.808,
+        1.814,
+        1.815,
+        1.811,
+        1.832,
+        1.863,
+        1.853
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "mandarin",
+      "phoneme": "r",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFrontMandarin-r.imageset\\MouthFrontMandarin-r.png",
+      "sourceGroup": "front_mandarin_3",
+      "rawSourceGroup": "front_mandarin_3",
+      "declaredFrames": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48
+      ],
+      "bestRawFrames": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.683,
+        1.685,
+        1.676,
+        1.692,
+        1.686,
+        1.675,
+        1.671,
+        1.698
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "mandarin",
+      "phoneme": "s",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFrontMandarin-s.imageset\\MouthFrontMandarin-s.png",
+      "sourceGroup": "front_mandarin_3",
+      "rawSourceGroup": "front_mandarin_3",
+      "declaredFrames": [
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143
+      ],
+      "bestRawFrames": [
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.691,
+        1.672,
+        1.685,
+        1.684,
+        1.663,
+        1.67,
+        1.683,
+        1.672
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "mandarin",
+      "phoneme": "sh",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFrontMandarin-sh.imageset\\MouthFrontMandarin-sh.png",
+      "sourceGroup": "front_mandarin_3",
+      "rawSourceGroup": "front_mandarin_3",
+      "declaredFrames": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "bestRawFrames": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.623,
+        1.627,
+        1.639,
+        1.621,
+        1.621,
+        1.635,
+        1.627,
+        1.633
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "mandarin",
+      "phoneme": "t",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFrontMandarin-t.imageset\\MouthFrontMandarin-t.png",
+      "sourceGroup": "front_mandarin_1",
+      "rawSourceGroup": "front_mandarin_1",
+      "declaredFrames": [
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164
+      ],
+      "bestRawFrames": [
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.65,
+        1.672,
+        1.675,
+        1.674,
+        1.669,
+        1.67,
+        1.665,
+        1.676
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "mandarin",
+      "phoneme": "v-a",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFrontMandarin-v-a.imageset\\MouthFrontMandarin-v-a.png",
+      "sourceGroup": "front_mandarin_vowels_1",
+      "rawSourceGroup": "front_mandarin_vowels_1",
+      "declaredFrames": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "bestRawFrames": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "roiMeanAbsoluteDifferences": [
+        4.9,
+        5.026,
+        4.983,
+        4.96,
+        5.003,
+        5.102,
+        5.195,
+        5.3
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "mandarin",
+      "phoneme": "v-e",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFrontMandarin-v-e.imageset\\MouthFrontMandarin-v-e.png",
+      "sourceGroup": "front_mandarin_1",
+      "rawSourceGroup": "front_mandarin_1",
+      "declaredFrames": [
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137
+      ],
+      "bestRawFrames": [
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.704,
+        1.698,
+        1.693,
+        1.706,
+        1.7,
+        1.703,
+        1.707,
+        1.661
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "mandarin",
+      "phoneme": "v-er",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFrontMandarin-v-er.imageset\\MouthFrontMandarin-v-er.png",
+      "sourceGroup": "front_mandarin_vowels_2",
+      "rawSourceGroup": "front_mandarin_vowels_2",
+      "declaredFrames": [
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149
+      ],
+      "bestRawFrames": [
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.653,
+        1.595,
+        1.586,
+        1.563,
+        1.566,
+        1.58,
+        1.587,
+        1.598
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "mandarin",
+      "phoneme": "v-i",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFrontMandarin-v-i.imageset\\MouthFrontMandarin-v-i.png",
+      "sourceGroup": "front_mandarin_2",
+      "rawSourceGroup": "front_mandarin_2",
+      "declaredFrames": [
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86
+      ],
+      "bestRawFrames": [
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.801,
+        1.808,
+        1.8,
+        1.839,
+        1.826,
+        1.823,
+        1.822,
+        1.766
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "mandarin",
+      "phoneme": "v-o",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFrontMandarin-v-o.imageset\\MouthFrontMandarin-v-o.png",
+      "sourceGroup": "front_mandarin_1",
+      "rawSourceGroup": "front_mandarin_1",
+      "declaredFrames": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "bestRawFrames": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.589,
+        1.629,
+        1.62,
+        1.605,
+        1.624,
+        1.633,
+        1.65,
+        1.651
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "mandarin",
+      "phoneme": "v-u",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFrontMandarin-v-u.imageset\\MouthFrontMandarin-v-u.png",
+      "sourceGroup": "front_mandarin_vowels_2",
+      "rawSourceGroup": "front_mandarin_vowels_2",
+      "declaredFrames": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "bestRawFrames": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.717,
+        1.708,
+        1.717,
+        1.708,
+        1.729,
+        1.737,
+        1.721,
+        1.736
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "mandarin",
+      "phoneme": "v-v",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFrontMandarin-v-v.imageset\\MouthFrontMandarin-v-v.png",
+      "sourceGroup": "front_mandarin_vowels_2",
+      "rawSourceGroup": "front_mandarin_vowels_2",
+      "declaredFrames": [
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99
+      ],
+      "bestRawFrames": [
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.64,
+        1.637,
+        1.641,
+        1.642,
+        1.644,
+        1.625,
+        1.627,
+        1.649
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "mandarin",
+      "phoneme": "w",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFrontMandarin-w.imageset\\MouthFrontMandarin-w.png",
+      "sourceGroup": "front_mandarin_3",
+      "rawSourceGroup": "front_mandarin_3",
+      "declaredFrames": [
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211
+      ],
+      "bestRawFrames": [
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.76,
+        1.727,
+        1.726,
+        1.733,
+        1.74,
+        1.73,
+        1.727,
+        1.725
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "mandarin",
+      "phoneme": "x",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFrontMandarin-x.imageset\\MouthFrontMandarin-x.png",
+      "sourceGroup": "front_mandarin_2",
+      "rawSourceGroup": "front_mandarin_2",
+      "declaredFrames": [
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128
+      ],
+      "bestRawFrames": [
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.87,
+        1.839,
+        1.822,
+        1.809,
+        1.813,
+        1.815,
+        1.836,
+        1.824
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "mandarin",
+      "phoneme": "y",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFrontMandarin-y.imageset\\MouthFrontMandarin-y.png",
+      "sourceGroup": "front_mandarin_3",
+      "rawSourceGroup": "front_mandarin_3",
+      "declaredFrames": [
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178
+      ],
+      "bestRawFrames": [
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.71,
+        1.74,
+        1.728,
+        1.729,
+        1.718,
+        1.739,
+        1.727,
+        1.725
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "mandarin",
+      "phoneme": "z",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFrontMandarin-z.imageset\\MouthFrontMandarin-z.png",
+      "sourceGroup": "front_mandarin_3",
+      "rawSourceGroup": "front_mandarin_3",
+      "declaredFrames": [
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77
+      ],
+      "bestRawFrames": [
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.71,
+        1.694,
+        1.687,
+        1.697,
+        1.707,
+        1.697,
+        1.675,
+        1.69
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "front",
+      "language": "mandarin",
+      "phoneme": "zh",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthFrontMandarin-zh.imageset\\MouthFrontMandarin-zh.png",
+      "sourceGroup": "front_mandarin_2",
+      "rawSourceGroup": "front_mandarin_2",
+      "declaredFrames": [
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198
+      ],
+      "bestRawFrames": [
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198
+      ],
+      "roiMeanAbsoluteDifferences": [
+        1.826,
+        1.831,
+        1.839,
+        1.833,
+        1.839,
+        1.833,
+        1.862,
+        1.861
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "english",
+      "phoneme": "b",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSide-b.imageset\\MouthSide-b.png",
+      "sourceGroup": "side_words_A",
+      "rawSourceGroup": "side_words_A",
+      "declaredFrames": [
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97
+      ],
+      "bestRawFrames": [
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.242,
+        2.25,
+        2.255,
+        2.221,
+        2.23,
+        2.224,
+        2.234,
+        2.236
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "english",
+      "phoneme": "ch",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSide-ch.imageset\\MouthSide-ch.png",
+      "sourceGroup": "side_words_F",
+      "rawSourceGroup": "side_words_F",
+      "declaredFrames": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "bestRawFrames": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.216,
+        2.233,
+        2.26,
+        2.297,
+        2.286,
+        2.284,
+        2.219,
+        2.225
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "english",
+      "phoneme": "d",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSide-d.imageset\\MouthSide-d.png",
+      "sourceGroup": "side_words_C",
+      "rawSourceGroup": "side_words_C",
+      "declaredFrames": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "bestRawFrames": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.264,
+        2.261,
+        2.262,
+        2.249,
+        2.253,
+        2.256,
+        2.252,
+        2.261
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "english",
+      "phoneme": "dh",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSide-dh.imageset\\MouthSide-dh.png",
+      "sourceGroup": "side_words_B_notext",
+      "rawSourceGroup": "side_words_B_notext",
+      "declaredFrames": [
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109
+      ],
+      "bestRawFrames": [
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.291,
+        2.281,
+        2.267,
+        2.259,
+        2.252,
+        2.271,
+        2.259,
+        2.267
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "english",
+      "phoneme": "f",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSide-f.imageset\\MouthSide-f.png",
+      "sourceGroup": "side_words_A",
+      "rawSourceGroup": "side_words_A",
+      "declaredFrames": [
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193
+      ],
+      "bestRawFrames": [
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.255,
+        2.26,
+        2.27,
+        2.322,
+        2.3,
+        2.292,
+        2.286,
+        2.237
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "english",
+      "phoneme": "g",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSide-g.imageset\\MouthSide-g.png",
+      "sourceGroup": "side_words_D_again",
+      "rawSourceGroup": "side_words_D_again",
+      "declaredFrames": [
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84
+      ],
+      "bestRawFrames": [
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.252,
+        2.276,
+        2.28,
+        2.285,
+        2.257,
+        2.259,
+        2.228,
+        2.23
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "english",
+      "phoneme": "h",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSide-h.imageset\\MouthSide-h.png",
+      "sourceGroup": "side_words_D_again",
+      "rawSourceGroup": "side_words_D_again",
+      "declaredFrames": [
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210
+      ],
+      "bestRawFrames": [
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.244,
+        2.259,
+        2.255,
+        2.258,
+        2.233,
+        2.291,
+        2.32,
+        2.309
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "english",
+      "phoneme": "jh",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSide-jh.imageset\\MouthSide-jh.png",
+      "sourceGroup": "side_words_F",
+      "rawSourceGroup": "side_words_F",
+      "declaredFrames": [
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "bestRawFrames": [
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.252,
+        2.259,
+        2.262,
+        2.288,
+        2.276,
+        2.296,
+        2.292,
+        2.293
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "english",
+      "phoneme": "k",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSide-k.imageset\\MouthSide-k.png",
+      "sourceGroup": "side_words_D_again",
+      "rawSourceGroup": "side_words_D_again",
+      "declaredFrames": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "bestRawFrames": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.295,
+        2.299,
+        2.289,
+        2.301,
+        2.296,
+        2.309,
+        2.303,
+        2.297
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "english",
+      "phoneme": "l",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSide-l.imageset\\MouthSide-l.png",
+      "sourceGroup": "side_words_C",
+      "rawSourceGroup": "side_words_C",
+      "declaredFrames": [
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100
+      ],
+      "bestRawFrames": [
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.268,
+        2.271,
+        2.253,
+        2.23,
+        2.197,
+        2.235,
+        2.238,
+        2.25
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "english",
+      "phoneme": "m",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSide-m.imageset\\MouthSide-m.png",
+      "sourceGroup": "side_words_A",
+      "rawSourceGroup": "side_words_A",
+      "declaredFrames": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "bestRawFrames": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.179,
+        2.171,
+        2.172,
+        2.167,
+        2.177,
+        2.174,
+        2.17,
+        2.171
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "english",
+      "phoneme": "n",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSide-n.imageset\\MouthSide-n.png",
+      "sourceGroup": "side_words_C",
+      "rawSourceGroup": "side_words_C",
+      "declaredFrames": [
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54
+      ],
+      "bestRawFrames": [
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.268,
+        2.279,
+        2.269,
+        2.283,
+        2.268,
+        2.286,
+        2.275,
+        2.255
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "english",
+      "phoneme": "ng",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSide-ng.imageset\\MouthSide-ng.png",
+      "sourceGroup": "side_words_D_again",
+      "rawSourceGroup": "side_words_D_again",
+      "declaredFrames": [
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168
+      ],
+      "bestRawFrames": [
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.246,
+        2.246,
+        2.235,
+        2.212,
+        2.214,
+        2.227,
+        2.247,
+        2.23
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "english",
+      "phoneme": "p",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSide-p.imageset\\MouthSide-p.png",
+      "sourceGroup": "side_words_A",
+      "rawSourceGroup": "side_words_A",
+      "declaredFrames": [
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58
+      ],
+      "bestRawFrames": [
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.234,
+        2.227,
+        2.26,
+        2.269,
+        2.281,
+        2.263,
+        2.266,
+        2.262
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "english",
+      "phoneme": "r",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSide-r.imageset\\MouthSide-r.png",
+      "sourceGroup": "side_words_C",
+      "rawSourceGroup": "side_words_C",
+      "declaredFrames": [
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185
+      ],
+      "bestRawFrames": [
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.232,
+        2.22,
+        2.197,
+        2.196,
+        2.173,
+        2.2,
+        2.222,
+        2.274
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "english",
+      "phoneme": "s",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSide-s.imageset\\MouthSide-s.png",
+      "sourceGroup": "side_words_E",
+      "rawSourceGroup": "side_words_E",
+      "declaredFrames": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "bestRawFrames": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.31,
+        2.298,
+        2.298,
+        2.317,
+        2.274,
+        2.242,
+        2.234,
+        2.268
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "english",
+      "phoneme": "sh",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSide-sh.imageset\\MouthSide-sh.png",
+      "sourceGroup": "side_words_E",
+      "rawSourceGroup": "side_words_E",
+      "declaredFrames": [
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146
+      ],
+      "bestRawFrames": [
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.204,
+        2.2,
+        2.216,
+        2.209,
+        2.205,
+        2.214,
+        2.202,
+        2.213
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "english",
+      "phoneme": "t",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSide-t.imageset\\MouthSide-t.png",
+      "sourceGroup": "side_words_B_notext",
+      "rawSourceGroup": "side_words_B_notext",
+      "declaredFrames": [
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184
+      ],
+      "bestRawFrames": [
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.256,
+        2.269,
+        2.285,
+        2.254,
+        2.25,
+        2.243,
+        2.272,
+        2.265
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "english",
+      "phoneme": "th",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSide-th.imageset\\MouthSide-th.png",
+      "sourceGroup": "side_words_B_notext",
+      "rawSourceGroup": "side_words_B_notext",
+      "declaredFrames": [
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76
+      ],
+      "bestRawFrames": [
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.317,
+        2.331,
+        2.29,
+        2.28,
+        2.289,
+        2.274,
+        2.287,
+        2.287
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "english",
+      "phoneme": "v",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSide-v.imageset\\MouthSide-v.png",
+      "sourceGroup": "side_words_B_notext",
+      "rawSourceGroup": "side_words_B_notext",
+      "declaredFrames": [
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "bestRawFrames": [
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.221,
+        2.239,
+        2.274,
+        2.321,
+        2.303,
+        2.303,
+        2.297,
+        2.306
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "english",
+      "phoneme": "v-a",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSide-v-a.imageset\\MouthSide-v-a.png",
+      "sourceGroup": "side_words_E",
+      "rawSourceGroup": "side_words_E",
+      "declaredFrames": [
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "bestRawFrames": [
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.249,
+        2.245,
+        2.281,
+        2.307,
+        2.285,
+        2.263,
+        2.276,
+        2.264
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "english",
+      "phoneme": "v-ae",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSide-v-ae.imageset\\MouthSide-v-ae.png",
+      "sourceGroup": "side_words_D_again",
+      "rawSourceGroup": "side_words_D_again",
+      "declaredFrames": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "bestRawFrames": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.28,
+        2.286,
+        2.279,
+        2.295,
+        2.286,
+        2.282,
+        2.277,
+        2.27
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "english",
+      "phoneme": "v-e",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSide-v-e.imageset\\MouthSide-v-e.png",
+      "sourceGroup": "side_words_C",
+      "rawSourceGroup": "side_words_C",
+      "declaredFrames": [
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190
+      ],
+      "bestRawFrames": [
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.236,
+        2.265,
+        2.284,
+        2.348,
+        2.316,
+        2.264,
+        2.259,
+        2.266
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "english",
+      "phoneme": "v-er",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSide-v-er.imageset\\MouthSide-v-er.png",
+      "sourceGroup": "side_words_F",
+      "rawSourceGroup": "side_words_F",
+      "declaredFrames": [
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181
+      ],
+      "bestRawFrames": [
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.288,
+        2.28,
+        2.258,
+        2.274,
+        2.29,
+        2.268,
+        2.272,
+        2.269
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "english",
+      "phoneme": "v-i",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSide-v-i.imageset\\MouthSide-v-i.png",
+      "sourceGroup": "side_words_B_notext",
+      "rawSourceGroup": "side_words_B_notext",
+      "declaredFrames": [
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186
+      ],
+      "bestRawFrames": [
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.283,
+        2.253,
+        2.246,
+        2.238,
+        2.267,
+        2.276,
+        2.267,
+        2.264
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "english",
+      "phoneme": "v-o",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSide-v-o.imageset\\MouthSide-v-o.png",
+      "sourceGroup": "side_words_C",
+      "rawSourceGroup": "side_words_C",
+      "declaredFrames": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "bestRawFrames": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.262,
+        2.268,
+        2.274,
+        2.279,
+        2.277,
+        2.262,
+        2.255,
+        2.243
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "english",
+      "phoneme": "v-u",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSide-v-u.imageset\\MouthSide-v-u.png",
+      "sourceGroup": "side_words_A",
+      "rawSourceGroup": "side_words_A",
+      "declaredFrames": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "bestRawFrames": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.186,
+        2.176,
+        2.169,
+        2.164,
+        2.181,
+        2.199,
+        2.208,
+        2.174
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "english",
+      "phoneme": "w",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSide-w.imageset\\MouthSide-w.png",
+      "sourceGroup": "side_words_F",
+      "rawSourceGroup": "side_words_F",
+      "declaredFrames": [
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115
+      ],
+      "bestRawFrames": [
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.173,
+        2.168,
+        2.188,
+        2.186,
+        2.152,
+        2.176,
+        2.187,
+        2.255
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "english",
+      "phoneme": "y",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSide-y.imageset\\MouthSide-y.png",
+      "sourceGroup": "side_words_F",
+      "rawSourceGroup": "side_words_F",
+      "declaredFrames": [
+        163,
+        164,
+        165,
+        166,
+        167,
+        168,
+        169,
+        170
+      ],
+      "bestRawFrames": [
+        163,
+        164,
+        165,
+        166,
+        167,
+        168,
+        169,
+        170
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.289,
+        2.301,
+        2.306,
+        2.304,
+        2.315,
+        2.289,
+        2.278,
+        2.294
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "english",
+      "phoneme": "z",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSide-z.imageset\\MouthSide-z.png",
+      "sourceGroup": "side_words_E",
+      "rawSourceGroup": "side_words_E",
+      "declaredFrames": [
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94
+      ],
+      "bestRawFrames": [
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.22,
+        2.22,
+        2.208,
+        2.21,
+        2.201,
+        2.205,
+        2.19,
+        2.218
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "english",
+      "phoneme": "zh",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSide-zh.imageset\\MouthSide-zh.png",
+      "sourceGroup": "side_words_E",
+      "rawSourceGroup": "side_words_E",
+      "declaredFrames": [
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205
+      ],
+      "bestRawFrames": [
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.269,
+        2.285,
+        2.265,
+        2.264,
+        2.281,
+        2.28,
+        2.3,
+        2.311
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "mandarin",
+      "phoneme": "b",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSideMandarin-b.imageset\\MouthSideMandarin-b.png",
+      "sourceGroup": "side_mandarin_clean_A",
+      "rawSourceGroup": "side_mandarin_clean_A",
+      "declaredFrames": [
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61
+      ],
+      "bestRawFrames": [
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.118,
+        2.126,
+        2.135,
+        2.155,
+        2.135,
+        2.147,
+        2.135,
+        2.135
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "mandarin",
+      "phoneme": "c",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSideMandarin-c.imageset\\MouthSideMandarin-c.png",
+      "sourceGroup": "side_mandarin_clean_E",
+      "rawSourceGroup": "side_mandarin_clean_E",
+      "declaredFrames": [
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193
+      ],
+      "bestRawFrames": [
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.286,
+        2.297,
+        2.273,
+        2.238,
+        2.227,
+        2.248,
+        2.243,
+        2.26
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "mandarin",
+      "phoneme": "ch",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSideMandarin-ch.imageset\\MouthSideMandarin-ch.png",
+      "sourceGroup": "side_mandarin_2",
+      "rawSourceGroup": "side_mandarin_2",
+      "declaredFrames": [
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217
+      ],
+      "bestRawFrames": [
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.365,
+        2.366,
+        2.386,
+        2.414,
+        2.363,
+        2.36,
+        2.371,
+        2.377
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "mandarin",
+      "phoneme": "d",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSideMandarin-d.imageset\\MouthSideMandarin-d.png",
+      "sourceGroup": "side_mandarin_clean_B",
+      "rawSourceGroup": "side_mandarin_clean_B",
+      "declaredFrames": [
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75
+      ],
+      "bestRawFrames": [
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.282,
+        2.277,
+        2.265,
+        2.243,
+        2.258,
+        2.26,
+        2.271,
+        2.269
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "mandarin",
+      "phoneme": "f",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSideMandarin-f.imageset\\MouthSideMandarin-f.png",
+      "sourceGroup": "side_mandarin_clean_A",
+      "rawSourceGroup": "side_mandarin_clean_A",
+      "declaredFrames": [
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199
+      ],
+      "bestRawFrames": [
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.136,
+        2.151,
+        2.16,
+        2.151,
+        2.127,
+        2.146,
+        2.15,
+        2.142
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "mandarin",
+      "phoneme": "g",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSideMandarin-g.imageset\\MouthSideMandarin-g.png",
+      "sourceGroup": "side_mandarin_2",
+      "rawSourceGroup": "side_mandarin_2",
+      "declaredFrames": [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "bestRawFrames": [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.301,
+        2.284,
+        2.285,
+        2.306,
+        2.278,
+        2.274,
+        2.287,
+        2.311
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "mandarin",
+      "phoneme": "h",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSideMandarin-h.imageset\\MouthSideMandarin-h.png",
+      "sourceGroup": "side_mandarin_2",
+      "rawSourceGroup": "side_mandarin_2",
+      "declaredFrames": [
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79
+      ],
+      "bestRawFrames": [
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.346,
+        2.359,
+        2.358,
+        2.34,
+        2.367,
+        2.391,
+        2.358,
+        2.351
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "mandarin",
+      "phoneme": "j",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSideMandarin-j.imageset\\MouthSideMandarin-j.png",
+      "sourceGroup": "side_mandarin_2",
+      "rawSourceGroup": "side_mandarin_2",
+      "declaredFrames": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107
+      ],
+      "bestRawFrames": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.348,
+        2.38,
+        2.37,
+        2.373,
+        2.366,
+        2.362,
+        2.352,
+        2.372
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "mandarin",
+      "phoneme": "k",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSideMandarin-k.imageset\\MouthSideMandarin-k.png",
+      "sourceGroup": "side_mandarin_2",
+      "rawSourceGroup": "side_mandarin_2",
+      "declaredFrames": [
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "bestRawFrames": [
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.326,
+        2.344,
+        2.302,
+        2.3,
+        2.314,
+        2.305,
+        2.319,
+        2.32
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "mandarin",
+      "phoneme": "l",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSideMandarin-l.imageset\\MouthSideMandarin-l.png",
+      "sourceGroup": "side_mandarin_clean_B",
+      "rawSourceGroup": "side_mandarin_clean_B",
+      "declaredFrames": [
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205
+      ],
+      "bestRawFrames": [
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.307,
+        2.298,
+        2.316,
+        2.29,
+        2.274,
+        2.261,
+        2.261,
+        2.29
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "mandarin",
+      "phoneme": "m",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSideMandarin-m.imageset\\MouthSideMandarin-m.png",
+      "sourceGroup": "side_mandarin_clean_A",
+      "rawSourceGroup": "side_mandarin_clean_A",
+      "declaredFrames": [
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149
+      ],
+      "bestRawFrames": [
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.123,
+        2.122,
+        2.116,
+        2.12,
+        2.102,
+        2.106,
+        2.113,
+        2.104
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "mandarin",
+      "phoneme": "n",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSideMandarin-n.imageset\\MouthSideMandarin-n.png",
+      "sourceGroup": "side_mandarin_clean_B",
+      "rawSourceGroup": "side_mandarin_clean_B",
+      "declaredFrames": [
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174
+      ],
+      "bestRawFrames": [
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.27,
+        2.24,
+        2.249,
+        2.265,
+        2.292,
+        2.293,
+        2.269,
+        2.267
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "mandarin",
+      "phoneme": "ng",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSideMandarin-ng.imageset\\MouthSideMandarin-ng.png",
+      "sourceGroup": "side_mandarin_ng",
+      "rawSourceGroup": "side_mandarin_ng",
+      "declaredFrames": [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "bestRawFrames": [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.266,
+        2.24,
+        2.246,
+        2.256,
+        2.249,
+        2.232,
+        2.244,
+        2.225
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "mandarin",
+      "phoneme": "p",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSideMandarin-p.imageset\\MouthSideMandarin-p.png",
+      "sourceGroup": "side_mandarin_clean_A",
+      "rawSourceGroup": "side_mandarin_clean_A",
+      "declaredFrames": [
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83
+      ],
+      "bestRawFrames": [
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.127,
+        2.126,
+        2.124,
+        2.122,
+        2.124,
+        2.13,
+        2.128,
+        2.127
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "mandarin",
+      "phoneme": "q",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSideMandarin-q.imageset\\MouthSideMandarin-q.png",
+      "sourceGroup": "side_mandarin_2",
+      "rawSourceGroup": "side_mandarin_2",
+      "declaredFrames": [
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133
+      ],
+      "bestRawFrames": [
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.345,
+        2.343,
+        2.377,
+        2.335,
+        2.344,
+        2.355,
+        2.354,
+        2.371
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "mandarin",
+      "phoneme": "r",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSideMandarin-r.imageset\\MouthSideMandarin-r.png",
+      "sourceGroup": "side_mandarin_3_clean_legacy",
+      "rawSourceGroup": "side_mandarin_3",
+      "declaredFrames": null,
+      "bestRawFrames": [
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.279,
+        2.274,
+        2.278,
+        2.282,
+        2.293,
+        2.294,
+        2.325,
+        2.281
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "mandarin",
+      "phoneme": "s",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSideMandarin-s.imageset\\MouthSideMandarin-s.png",
+      "sourceGroup": "side_mandarin_clean_F",
+      "rawSourceGroup": "side_mandarin_clean_F",
+      "declaredFrames": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "bestRawFrames": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.202,
+        2.219,
+        2.172,
+        2.193,
+        2.191,
+        2.184,
+        2.188,
+        2.184
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "mandarin",
+      "phoneme": "sh",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSideMandarin-sh.imageset\\MouthSideMandarin-sh.png",
+      "sourceGroup": "side_mandarin_3_clean_legacy",
+      "rawSourceGroup": "side_mandarin_3",
+      "declaredFrames": null,
+      "bestRawFrames": [
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.251,
+        2.248,
+        2.235,
+        2.245,
+        2.249,
+        2.254,
+        2.272,
+        2.253
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "mandarin",
+      "phoneme": "t",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSideMandarin-t.imageset\\MouthSideMandarin-t.png",
+      "sourceGroup": "side_mandarin_clean_B",
+      "rawSourceGroup": "side_mandarin_clean_B",
+      "declaredFrames": [
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124
+      ],
+      "bestRawFrames": [
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.308,
+        2.283,
+        2.283,
+        2.301,
+        2.288,
+        2.264,
+        2.271,
+        2.287
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "mandarin",
+      "phoneme": "v-a",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSideMandarin-v-a.imageset\\MouthSideMandarin-v-a.png",
+      "sourceGroup": "side_mandarin_vowels_1",
+      "rawSourceGroup": "side_mandarin_vowels_1",
+      "declaredFrames": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "bestRawFrames": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.267,
+        2.264,
+        2.264,
+        2.276,
+        2.27,
+        2.246,
+        2.274,
+        2.289
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "mandarin",
+      "phoneme": "v-e",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSideMandarin-v-e.imageset\\MouthSideMandarin-v-e.png",
+      "sourceGroup": "side_mandarin_vowels_1",
+      "rawSourceGroup": "side_mandarin_vowels_1",
+      "declaredFrames": [
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141
+      ],
+      "bestRawFrames": [
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.257,
+        2.261,
+        2.261,
+        2.268,
+        2.279,
+        2.265,
+        2.269,
+        2.285
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "mandarin",
+      "phoneme": "v-er",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSideMandarin-v-er.imageset\\MouthSideMandarin-v-er.png",
+      "sourceGroup": "side_mandarin_vowels_2",
+      "rawSourceGroup": "side_mandarin_vowels_2",
+      "declaredFrames": [
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149
+      ],
+      "bestRawFrames": [
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.256,
+        2.227,
+        2.233,
+        2.26,
+        2.238,
+        2.24,
+        2.251,
+        2.28
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "mandarin",
+      "phoneme": "v-i",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSideMandarin-v-i.imageset\\MouthSideMandarin-v-i.png",
+      "sourceGroup": "side_mandarin_vowels_1",
+      "rawSourceGroup": "side_mandarin_vowels_1",
+      "declaredFrames": [
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195
+      ],
+      "bestRawFrames": [
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.289,
+        2.278,
+        2.255,
+        2.267,
+        2.272,
+        2.266,
+        2.254,
+        2.259
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "mandarin",
+      "phoneme": "v-o",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSideMandarin-v-o.imageset\\MouthSideMandarin-v-o.png",
+      "sourceGroup": "side_mandarin_clean_A",
+      "rawSourceGroup": "side_mandarin_clean_A",
+      "declaredFrames": [
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158
+      ],
+      "bestRawFrames": [
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.101,
+        2.101,
+        2.093,
+        2.106,
+        2.109,
+        2.102,
+        2.105,
+        2.1
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "mandarin",
+      "phoneme": "v-u",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSideMandarin-v-u.imageset\\MouthSideMandarin-v-u.png",
+      "sourceGroup": "side_mandarin_clean_F",
+      "rawSourceGroup": "side_mandarin_clean_F",
+      "declaredFrames": [
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201
+      ],
+      "bestRawFrames": [
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.227,
+        2.216,
+        2.234,
+        2.238,
+        2.224,
+        2.221,
+        2.238,
+        2.225
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "mandarin",
+      "phoneme": "v-v",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSideMandarin-v-v.imageset\\MouthSideMandarin-v-v.png",
+      "sourceGroup": "side_words_A",
+      "rawSourceGroup": "side_words_A",
+      "declaredFrames": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "bestRawFrames": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.169,
+        2.163,
+        2.178,
+        2.195,
+        2.208,
+        2.174,
+        2.191,
+        2.221
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "mandarin",
+      "phoneme": "w",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSideMandarin-w.imageset\\MouthSideMandarin-w.png",
+      "sourceGroup": "side_mandarin_clean_F",
+      "rawSourceGroup": "side_mandarin_clean_F",
+      "declaredFrames": [
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198
+      ],
+      "bestRawFrames": [
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.217,
+        2.228,
+        2.227,
+        2.236,
+        2.229,
+        2.245,
+        2.248,
+        2.234
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "mandarin",
+      "phoneme": "x",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSideMandarin-x.imageset\\MouthSideMandarin-x.png",
+      "sourceGroup": "side_mandarin_2",
+      "rawSourceGroup": "side_mandarin_2",
+      "declaredFrames": [
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162
+      ],
+      "bestRawFrames": [
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.347,
+        2.362,
+        2.358,
+        2.387,
+        2.379,
+        2.364,
+        2.363,
+        2.38
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "mandarin",
+      "phoneme": "y",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSideMandarin-y.imageset\\MouthSideMandarin-y.png",
+      "sourceGroup": "side_mandarin_clean_F",
+      "rawSourceGroup": "side_mandarin_clean_F",
+      "declaredFrames": [
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88
+      ],
+      "bestRawFrames": [
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.21,
+        2.207,
+        2.212,
+        2.224,
+        2.219,
+        2.246,
+        2.211,
+        2.219
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "mandarin",
+      "phoneme": "z",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSideMandarin-z.imageset\\MouthSideMandarin-z.png",
+      "sourceGroup": "side_mandarin_3_clean_legacy",
+      "rawSourceGroup": "side_mandarin_3",
+      "declaredFrames": null,
+      "bestRawFrames": [
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.289,
+        2.324,
+        2.279,
+        2.277,
+        2.283,
+        2.29,
+        2.299,
+        2.279
+      ],
+      "rawFrameCount": 226
+    },
+    {
+      "orientation": "side",
+      "language": "mandarin",
+      "phoneme": "zh",
+      "asset": "C:\\Users\\27654\\Documents\\Codex\\2026-11-14\\da\\work\\saylume-ios-v12-final\\SayLume-iOS\\SayLume\\Resources\\Assets.xcassets\\MouthSideMandarin-zh.imageset\\MouthSideMandarin-zh.png",
+      "sourceGroup": "side_mandarin_2",
+      "rawSourceGroup": "side_mandarin_2",
+      "declaredFrames": [
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198
+      ],
+      "bestRawFrames": [
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198
+      ],
+      "roiMeanAbsoluteDifferences": [
+        2.361,
+        2.385,
+        2.37,
+        2.376,
+        2.367,
+        2.364,
+        2.386,
+        2.394
+      ],
+      "rawFrameCount": 226
+    }
+  ],
+  "errors": []
+}

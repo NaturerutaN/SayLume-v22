@@ -1,0 +1,818 @@
+[
+  {
+    "orientation": "front",
+    "phoneme": "m",
+    "start": 0.4,
+    "end": 1.11,
+    "frameIndices": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "sourceGroup": "front_words_A"
+  },
+  {
+    "orientation": "front",
+    "phoneme": "p",
+    "start": 2.68,
+    "end": 3.33,
+    "frameIndices": [
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71
+    ],
+    "sourceGroup": "front_words_A"
+  },
+  {
+    "orientation": "front",
+    "phoneme": "b",
+    "start": 5.41,
+    "end": 6.02,
+    "frameIndices": [
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136
+    ],
+    "sourceGroup": "front_words_A"
+  },
+  {
+    "orientation": "front",
+    "phoneme": "f",
+    "start": 7.83,
+    "end": 8.31,
+    "frameIndices": [
+      187,
+      188,
+      189,
+      190,
+      191,
+      192,
+      193,
+      194
+    ],
+    "sourceGroup": "front_words_A"
+  },
+  {
+    "orientation": "front",
+    "phoneme": "v",
+    "start": 0.71,
+    "end": 1.43,
+    "frameIndices": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+    ],
+    "sourceGroup": "front_words_B"
+  },
+  {
+    "orientation": "front",
+    "phoneme": "th",
+    "start": 2.78,
+    "end": 3.11,
+    "frameIndices": [
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73
+    ],
+    "sourceGroup": "front_words_B"
+  },
+  {
+    "orientation": "front",
+    "phoneme": "dh",
+    "start": 4.9,
+    "end": 5.49,
+    "frameIndices": [
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124
+    ],
+    "sourceGroup": "front_words_B"
+  },
+  {
+    "orientation": "front",
+    "phoneme": "t",
+    "start": 7.39,
+    "end": 7.92,
+    "frameIndices": [
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      184
+    ],
+    "sourceGroup": "front_words_B"
+  },
+  {
+    "orientation": "front",
+    "phoneme": "d",
+    "start": 0.51,
+    "end": 1.07,
+    "frameIndices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "sourceGroup": "front_words_C"
+  },
+  {
+    "orientation": "front",
+    "phoneme": "n",
+    "start": 2.72,
+    "end": 3.46,
+    "frameIndices": [
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72
+    ],
+    "sourceGroup": "front_words_C"
+  },
+  {
+    "orientation": "front",
+    "phoneme": "l",
+    "start": 5.15,
+    "end": 5.77,
+    "frameIndices": [
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130
+    ],
+    "sourceGroup": "front_words_C"
+  },
+  {
+    "orientation": "front",
+    "phoneme": "r",
+    "start": 8.04,
+    "end": 8.71,
+    "frameIndices": [
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199
+    ],
+    "sourceGroup": "front_words_C"
+  },
+  {
+    "orientation": "front",
+    "phoneme": "k",
+    "start": 0.62,
+    "end": 1.03,
+    "frameIndices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "sourceGroup": "front_words_D"
+  },
+  {
+    "orientation": "front",
+    "phoneme": "g",
+    "start": 2.94,
+    "end": 3.59,
+    "frameIndices": [
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77
+    ],
+    "sourceGroup": "front_words_D"
+  },
+  {
+    "orientation": "front",
+    "phoneme": "ng",
+    "start": 5.38,
+    "end": 6.19,
+    "frameIndices": [
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151
+    ],
+    "sourceGroup": "front_words_D"
+  },
+  {
+    "orientation": "front",
+    "phoneme": "h",
+    "start": 7.66,
+    "end": 8.0,
+    "frameIndices": [
+      183,
+      184,
+      185,
+      186,
+      187,
+      188,
+      189,
+      190
+    ],
+    "sourceGroup": "front_words_D"
+  },
+  {
+    "orientation": "front",
+    "phoneme": "s",
+    "start": 0.96,
+    "end": 1.54,
+    "frameIndices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "sourceGroup": "front_words_E"
+  },
+  {
+    "orientation": "front",
+    "phoneme": "z",
+    "start": 2.75,
+    "end": 3.33,
+    "frameIndices": [
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73
+    ],
+    "sourceGroup": "front_words_E"
+  },
+  {
+    "orientation": "front",
+    "phoneme": "sh",
+    "start": 5.3,
+    "end": 5.94,
+    "frameIndices": [
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134
+    ],
+    "sourceGroup": "front_words_E"
+  },
+  {
+    "orientation": "front",
+    "phoneme": "zh",
+    "start": 8.01,
+    "end": 8.63,
+    "frameIndices": [
+      199,
+      200,
+      201,
+      202,
+      203,
+      204,
+      205,
+      206
+    ],
+    "sourceGroup": "front_words_E"
+  },
+  {
+    "orientation": "front",
+    "phoneme": "ch",
+    "start": 0.52,
+    "end": 1.24,
+    "frameIndices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "sourceGroup": "front_words_F"
+  },
+  {
+    "orientation": "front",
+    "phoneme": "jh",
+    "start": 2.6,
+    "end": 3.35,
+    "frameIndices": [
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69
+    ],
+    "sourceGroup": "front_words_F"
+  },
+  {
+    "orientation": "front",
+    "phoneme": "w",
+    "start": 4.91,
+    "end": 5.81,
+    "frameIndices": [
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124
+    ],
+    "sourceGroup": "front_words_F"
+  },
+  {
+    "orientation": "front",
+    "phoneme": "y",
+    "start": 7.36,
+    "end": 8.17,
+    "frameIndices": [
+      176,
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183
+    ],
+    "sourceGroup": "front_words_F"
+  },
+  {
+    "orientation": "side",
+    "phoneme": "m",
+    "start": 0.33,
+    "end": 0.92,
+    "frameIndices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "sourceGroup": "side_words_A"
+  },
+  {
+    "orientation": "side",
+    "phoneme": "p",
+    "start": 2.15,
+    "end": 2.68,
+    "frameIndices": [
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58
+    ],
+    "sourceGroup": "side_words_A"
+  },
+  {
+    "orientation": "side",
+    "phoneme": "b",
+    "start": 3.78,
+    "end": 4.24,
+    "frameIndices": [
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97
+    ],
+    "sourceGroup": "side_words_A"
+  },
+  {
+    "orientation": "side",
+    "phoneme": "f",
+    "start": 7.77,
+    "end": 8.25,
+    "frameIndices": [
+      186,
+      187,
+      188,
+      189,
+      190,
+      191,
+      192,
+      193
+    ],
+    "sourceGroup": "side_words_A"
+  },
+  {
+    "orientation": "side",
+    "phoneme": "v",
+    "start": 1.15,
+    "end": 1.75,
+    "frameIndices": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+    ],
+    "sourceGroup": "side_words_B_notext"
+  },
+  {
+    "orientation": "side",
+    "phoneme": "th",
+    "start": 2.88,
+    "end": 3.17,
+    "frameIndices": [
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76
+    ],
+    "sourceGroup": "side_words_B_notext"
+  },
+  {
+    "orientation": "side",
+    "phoneme": "dh",
+    "start": 4.29,
+    "end": 4.61,
+    "frameIndices": [
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109
+    ],
+    "sourceGroup": "side_words_B_notext"
+  },
+  {
+    "orientation": "side",
+    "phoneme": "t",
+    "start": 7.39,
+    "end": 7.79,
+    "frameIndices": [
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      184
+    ],
+    "sourceGroup": "side_words_B_notext"
+  },
+  {
+    "orientation": "side",
+    "phoneme": "d",
+    "start": 0.49,
+    "end": 0.87,
+    "frameIndices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "sourceGroup": "side_words_C"
+  },
+  {
+    "orientation": "side",
+    "phoneme": "n",
+    "start": 1.99,
+    "end": 2.7,
+    "frameIndices": [
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54
+    ],
+    "sourceGroup": "side_words_C"
+  },
+  {
+    "orientation": "side",
+    "phoneme": "l",
+    "start": 3.88,
+    "end": 4.23,
+    "frameIndices": [
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100
+    ],
+    "sourceGroup": "side_words_C"
+  },
+  {
+    "orientation": "side",
+    "phoneme": "r",
+    "start": 7.43,
+    "end": 8.05,
+    "frameIndices": [
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185
+    ],
+    "sourceGroup": "side_words_C"
+  },
+  {
+    "orientation": "side",
+    "phoneme": "k",
+    "start": 0.78,
+    "end": 1.13,
+    "frameIndices": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "sourceGroup": "side_words_D_again"
+  },
+  {
+    "orientation": "side",
+    "phoneme": "g",
+    "start": 2.93,
+    "end": 3.63,
+    "frameIndices": [
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84
+    ],
+    "sourceGroup": "side_words_D_again"
+  },
+  {
+    "orientation": "side",
+    "phoneme": "ng",
+    "start": 6.24,
+    "end": 6.89,
+    "frameIndices": [
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168
+    ],
+    "sourceGroup": "side_words_D_again"
+  },
+  {
+    "orientation": "side",
+    "phoneme": "h",
+    "start": 8.47,
+    "end": 8.74,
+    "frameIndices": [
+      203,
+      204,
+      205,
+      206,
+      207,
+      208,
+      209,
+      210
+    ],
+    "sourceGroup": "side_words_D_again"
+  },
+  {
+    "orientation": "side",
+    "phoneme": "s",
+    "start": 0.62,
+    "end": 1.2,
+    "frameIndices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "sourceGroup": "side_words_E"
+  },
+  {
+    "orientation": "side",
+    "phoneme": "z",
+    "start": 3.66,
+    "end": 4.26,
+    "frameIndices": [
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94
+    ],
+    "sourceGroup": "side_words_E"
+  },
+  {
+    "orientation": "side",
+    "phoneme": "sh",
+    "start": 5.83,
+    "end": 6.41,
+    "frameIndices": [
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146
+    ],
+    "sourceGroup": "side_words_E"
+  },
+  {
+    "orientation": "side",
+    "phoneme": "zh",
+    "start": 7.99,
+    "end": 8.6,
+    "frameIndices": [
+      198,
+      199,
+      200,
+      201,
+      202,
+      203,
+      204,
+      205
+    ],
+    "sourceGroup": "side_words_E"
+  },
+  {
+    "orientation": "side",
+    "phoneme": "ch",
+    "start": 0.34,
+    "end": 0.96,
+    "frameIndices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "sourceGroup": "side_words_F"
+  },
+  {
+    "orientation": "side",
+    "phoneme": "jh",
+    "start": 2.12,
+    "end": 2.73,
+    "frameIndices": [
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57
+    ],
+    "sourceGroup": "side_words_F"
+  },
+  {
+    "orientation": "side",
+    "phoneme": "w",
+    "start": 4.53,
+    "end": 5.21,
+    "frameIndices": [
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115
+    ],
+    "sourceGroup": "side_words_F"
+  },
+  {
+    "orientation": "side",
+    "phoneme": "y",
+    "start": 6.82,
+    "end": 7.5,
+    "frameIndices": [
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170
+    ],
+    "sourceGroup": "side_words_F"
+  }
+]

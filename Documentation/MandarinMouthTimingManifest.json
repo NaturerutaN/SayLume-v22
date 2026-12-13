@@ -1,0 +1,760 @@
+[
+  {
+    "orientation": "front",
+    "phoneme": "b",
+    "start": 0.46,
+    "end": 0.88,
+    "frameIndices": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "sourceGroup": "front_mandarin_1"
+  },
+  {
+    "orientation": "front",
+    "phoneme": "p",
+    "start": 2.85,
+    "end": 3.17,
+    "frameIndices": [
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75
+    ],
+    "sourceGroup": "front_mandarin_1"
+  },
+  {
+    "orientation": "front",
+    "phoneme": "m",
+    "start": 3.29,
+    "end": 3.52,
+    "frameIndices": [
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85
+    ],
+    "sourceGroup": "front_mandarin_1"
+  },
+  {
+    "orientation": "front",
+    "phoneme": "f",
+    "start": 4.4,
+    "end": 4.83,
+    "frameIndices": [
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112
+    ],
+    "sourceGroup": "front_mandarin_1"
+  },
+  {
+    "orientation": "front",
+    "phoneme": "d",
+    "start": 5.33,
+    "end": 5.76,
+    "frameIndices": [
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134
+    ],
+    "sourceGroup": "front_mandarin_1"
+  },
+  {
+    "orientation": "front",
+    "phoneme": "t",
+    "start": 6.56,
+    "end": 7.06,
+    "frameIndices": [
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164
+    ],
+    "sourceGroup": "front_mandarin_1"
+  },
+  {
+    "orientation": "front",
+    "phoneme": "n",
+    "start": 7.93,
+    "end": 8.41,
+    "frameIndices": [
+      190,
+      191,
+      192,
+      193,
+      194,
+      195,
+      196,
+      197
+    ],
+    "sourceGroup": "front_mandarin_1"
+  },
+  {
+    "orientation": "front",
+    "phoneme": "l",
+    "start": 8.52,
+    "end": 8.92,
+    "frameIndices": [
+      204,
+      205,
+      206,
+      207,
+      208,
+      209,
+      210,
+      211
+    ],
+    "sourceGroup": "front_mandarin_1"
+  },
+  {
+    "orientation": "front",
+    "phoneme": "g",
+    "start": 0.28,
+    "end": 0.71,
+    "frameIndices": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "sourceGroup": "front_mandarin_2"
+  },
+  {
+    "orientation": "front",
+    "phoneme": "k",
+    "start": 1.17,
+    "end": 1.71,
+    "frameIndices": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ],
+    "sourceGroup": "front_mandarin_2"
+  },
+  {
+    "orientation": "front",
+    "phoneme": "h",
+    "start": 2.15,
+    "end": 2.58,
+    "frameIndices": [
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58
+    ],
+    "sourceGroup": "front_mandarin_2"
+  },
+  {
+    "orientation": "front",
+    "phoneme": "j",
+    "start": 3.15,
+    "end": 3.69,
+    "frameIndices": [
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82
+    ],
+    "sourceGroup": "front_mandarin_2"
+  },
+  {
+    "orientation": "front",
+    "phoneme": "q",
+    "start": 3.9,
+    "end": 4.61,
+    "frameIndices": [
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100
+    ],
+    "sourceGroup": "front_mandarin_2"
+  },
+  {
+    "orientation": "front",
+    "phoneme": "x",
+    "start": 5.07,
+    "end": 5.71,
+    "frameIndices": [
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128
+    ],
+    "sourceGroup": "front_mandarin_2"
+  },
+  {
+    "orientation": "front",
+    "phoneme": "zh",
+    "start": 7.75,
+    "end": 8.23,
+    "frameIndices": [
+      191,
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198
+    ],
+    "sourceGroup": "front_mandarin_2"
+  },
+  {
+    "orientation": "front",
+    "phoneme": "ch",
+    "start": 8.62,
+    "end": 9.12,
+    "frameIndices": [
+      206,
+      207,
+      208,
+      209,
+      210,
+      211,
+      212,
+      213
+    ],
+    "sourceGroup": "front_mandarin_2"
+  },
+  {
+    "orientation": "front",
+    "phoneme": "sh",
+    "start": 0.33,
+    "end": 1.07,
+    "frameIndices": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "sourceGroup": "front_mandarin_3"
+  },
+  {
+    "orientation": "front",
+    "phoneme": "r",
+    "start": 1.73,
+    "end": 2.29,
+    "frameIndices": [
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48
+    ],
+    "sourceGroup": "front_mandarin_3"
+  },
+  {
+    "orientation": "front",
+    "phoneme": "z",
+    "start": 2.95,
+    "end": 3.53,
+    "frameIndices": [
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77
+    ],
+    "sourceGroup": "front_mandarin_3"
+  },
+  {
+    "orientation": "front",
+    "phoneme": "c",
+    "start": 4.23,
+    "end": 4.9,
+    "frameIndices": [
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108
+    ],
+    "sourceGroup": "front_mandarin_3"
+  },
+  {
+    "orientation": "front",
+    "phoneme": "s",
+    "start": 5.69,
+    "end": 6.37,
+    "frameIndices": [
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143
+    ],
+    "sourceGroup": "front_mandarin_3"
+  },
+  {
+    "orientation": "front",
+    "phoneme": "y",
+    "start": 7.14,
+    "end": 7.74,
+    "frameIndices": [
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178
+    ],
+    "sourceGroup": "front_mandarin_3"
+  },
+  {
+    "orientation": "front",
+    "phoneme": "w",
+    "start": 8.53,
+    "end": 9.09,
+    "frameIndices": [
+      204,
+      205,
+      206,
+      207,
+      208,
+      209,
+      210,
+      211
+    ],
+    "sourceGroup": "front_mandarin_3"
+  },
+  {
+    "orientation": "side",
+    "phoneme": "b",
+    "start": 2.25,
+    "end": 2.47,
+    "frameIndices": [
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61
+    ],
+    "sourceGroup": "side_mandarin_clean_A"
+  },
+  {
+    "orientation": "side",
+    "phoneme": "p",
+    "start": 3.19,
+    "end": 3.62,
+    "frameIndices": [
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83
+    ],
+    "sourceGroup": "side_mandarin_clean_A"
+  },
+  {
+    "orientation": "side",
+    "phoneme": "m",
+    "start": 5.92,
+    "end": 6.95,
+    "frameIndices": [
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149
+    ],
+    "sourceGroup": "side_mandarin_clean_A"
+  },
+  {
+    "orientation": "side",
+    "phoneme": "f",
+    "start": 8.03,
+    "end": 8.25,
+    "frameIndices": [
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199
+    ],
+    "sourceGroup": "side_mandarin_clean_A"
+  },
+  {
+    "orientation": "side",
+    "phoneme": "d",
+    "start": 2.86,
+    "end": 3.21,
+    "frameIndices": [
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75
+    ],
+    "sourceGroup": "side_mandarin_clean_B"
+  },
+  {
+    "orientation": "side",
+    "phoneme": "t",
+    "start": 4.9,
+    "end": 5.23,
+    "frameIndices": [
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124
+    ],
+    "sourceGroup": "side_mandarin_clean_B"
+  },
+  {
+    "orientation": "side",
+    "phoneme": "n",
+    "start": 6.98,
+    "end": 7.14,
+    "frameIndices": [
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174
+    ],
+    "sourceGroup": "side_mandarin_clean_B"
+  },
+  {
+    "orientation": "side",
+    "phoneme": "l",
+    "start": 8.26,
+    "end": 8.64,
+    "frameIndices": [
+      198,
+      199,
+      200,
+      201,
+      202,
+      203,
+      204,
+      205
+    ],
+    "sourceGroup": "side_mandarin_clean_B"
+  },
+  {
+    "orientation": "side",
+    "phoneme": "g",
+    "start": 0.97,
+    "end": 1.36,
+    "frameIndices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "sourceGroup": "side_mandarin_2"
+  },
+  {
+    "orientation": "side",
+    "phoneme": "k",
+    "start": 1.94,
+    "end": 2.4,
+    "frameIndices": [
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53
+    ],
+    "sourceGroup": "side_mandarin_2"
+  },
+  {
+    "orientation": "side",
+    "phoneme": "h",
+    "start": 3.04,
+    "end": 3.42,
+    "frameIndices": [
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79
+    ],
+    "sourceGroup": "side_mandarin_2"
+  },
+  {
+    "orientation": "side",
+    "phoneme": "j",
+    "start": 4.19,
+    "end": 4.7,
+    "frameIndices": [
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107
+    ],
+    "sourceGroup": "side_mandarin_2"
+  },
+  {
+    "orientation": "side",
+    "phoneme": "q",
+    "start": 5.28,
+    "end": 5.91,
+    "frameIndices": [
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133
+    ],
+    "sourceGroup": "side_mandarin_2"
+  },
+  {
+    "orientation": "side",
+    "phoneme": "x",
+    "start": 6.47,
+    "end": 7.04,
+    "frameIndices": [
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162
+    ],
+    "sourceGroup": "side_mandarin_2"
+  },
+  {
+    "orientation": "side",
+    "phoneme": "zh",
+    "start": 7.8,
+    "end": 8.24,
+    "frameIndices": [
+      191,
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198
+    ],
+    "sourceGroup": "side_mandarin_2"
+  },
+  {
+    "orientation": "side",
+    "phoneme": "ch",
+    "start": 8.76,
+    "end": 9.23,
+    "frameIndices": [
+      210,
+      211,
+      212,
+      213,
+      214,
+      215,
+      216,
+      217
+    ],
+    "sourceGroup": "side_mandarin_2"
+  },
+  {
+    "orientation": "side",
+    "phoneme": "sh",
+    "start": null,
+    "end": null,
+    "frameIndices": null,
+    "sourceGroup": "side_mandarin_3_clean_legacy",
+    "overrideReason": "Clean MiniMax mouth motion retained after visual review."
+  },
+  {
+    "orientation": "side",
+    "phoneme": "r",
+    "start": null,
+    "end": null,
+    "frameIndices": null,
+    "sourceGroup": "side_mandarin_3_clean_legacy",
+    "overrideReason": "Clean MiniMax mouth motion retained after visual review."
+  },
+  {
+    "orientation": "side",
+    "phoneme": "z",
+    "start": null,
+    "end": null,
+    "frameIndices": null,
+    "sourceGroup": "side_mandarin_3_clean_legacy",
+    "overrideReason": "Clean MiniMax mouth motion retained after visual review."
+  },
+  {
+    "orientation": "side",
+    "phoneme": "c",
+    "start": 7.75,
+    "end": 8.33,
+    "frameIndices": [
+      186,
+      187,
+      188,
+      189,
+      190,
+      191,
+      192,
+      193
+    ],
+    "sourceGroup": "side_mandarin_clean_E"
+  },
+  {
+    "orientation": "side",
+    "phoneme": "s",
+    "start": 0.68,
+    "end": 1.26,
+    "frameIndices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "sourceGroup": "side_mandarin_clean_F"
+  },
+  {
+    "orientation": "side",
+    "phoneme": "y",
+    "start": 3.41,
+    "end": 3.84,
+    "frameIndices": [
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88
+    ],
+    "sourceGroup": "side_mandarin_clean_F"
+  },
+  {
+    "orientation": "side",
+    "phoneme": "w",
+    "start": 7.96,
+    "end": 8.49,
+    "frameIndices": [
+      191,
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198
+    ],
+    "sourceGroup": "side_mandarin_clean_F"
+  }
+]

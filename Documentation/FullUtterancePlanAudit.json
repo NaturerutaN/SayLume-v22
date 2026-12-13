@@ -1,0 +1,113 @@
+{
+  "availableAssetCounts": {
+    "english": 31,
+    "mandarin": 31
+  },
+  "stats": {
+    "english/sounds": {
+      "items": 44,
+      "minGestures": 1,
+      "maxGestures": 1,
+      "averageGestures": 1.0
+    },
+    "english/words": {
+      "items": 320,
+      "minGestures": 2,
+      "maxGestures": 9,
+      "averageGestures": 4.51
+    },
+    "english/sentences": {
+      "items": 120,
+      "minGestures": 7,
+      "maxGestures": 45,
+      "averageGestures": 23.76
+    },
+    "mandarin/sounds": {
+      "items": 120,
+      "minGestures": 1,
+      "maxGestures": 1,
+      "averageGestures": 1.0
+    },
+    "mandarin/words": {
+      "items": 240,
+      "minGestures": 3,
+      "maxGestures": 9,
+      "averageGestures": 5.25
+    },
+    "mandarin/sentences": {
+      "items": 100,
+      "minGestures": 9,
+      "maxGestures": 48,
+      "averageGestures": 21.62
+    }
+  },
+  "usedSymbols": {
+    "english": [
+      "b",
+      "ch",
+      "d",
+      "dh",
+      "f",
+      "g",
+      "h",
+      "jh",
+      "k",
+      "l",
+      "m",
+      "n",
+      "ng",
+      "p",
+      "r",
+      "s",
+      "sh",
+      "t",
+      "th",
+      "v",
+      "v-a",
+      "v-ae",
+      "v-e",
+      "v-er",
+      "v-i",
+      "v-o",
+      "v-u",
+      "w",
+      "y",
+      "z",
+      "zh"
+    ],
+    "mandarin": [
+      "b",
+      "c",
+      "ch",
+      "d",
+      "f",
+      "g",
+      "h",
+      "j",
+      "k",
+      "l",
+      "m",
+      "n",
+      "ng",
+      "p",
+      "q",
+      "r",
+      "s",
+      "sh",
+      "t",
+      "v-a",
+      "v-e",
+      "v-er",
+      "v-i",
+      "v-o",
+      "v-u",
+      "v-v",
+      "w",
+      "x",
+      "y",
+      "z",
+      "zh"
+    ]
+  },
+  "errors": []
+}
